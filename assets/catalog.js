@@ -1,6 +1,8 @@
 // Search snapshot of the three public indexes. Prices stay on the service pages.
 // Each row contains site, category, title, description, path and search terms.
 const impactCatalog = [
+  [0, "Academy", "Curriculum map", "Explore 48 lessons, seven courses and seven practical paths.", "#curriculum", "lesson learning courses foundation curriculum study learn"],
+  [0, "Project", "Foundation capstone", "Use six tasks to make a plan for Odalys’s rental business.", "#cm-capstone", "projects capstone dossier six tasks capstones"],
   [0, "Guide", "A cash-flow sheet for the next twelve weeks", "", "academy/guides/twelve-week-cash-flow.html", "Twelve-week cash-flow sheet"],
   [0, "Guide", "Invoices that get paid, and reminders that stop on time", "", "academy/guides/invoices-that-get-paid.html", "Who owes me (receivables list)"],
   [0, "Guide", "Keep the books in an hour a week", "", "academy/guides/weekly-books.html", "Weekly books"],

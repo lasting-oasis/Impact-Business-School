@@ -12,6 +12,8 @@ the ready-to-serve site, including the English and Spanish learning libraries.
   three illustrated scenes. The School opens the order story, Solutions opens the service
   catalog and Network opens the directory panel.
 - `assets/portal.js` and `assets/portal.css` handle navigation, search and comparisons.
+- `assets/curriculum.js` and `assets/curriculum.css` enhance the homepage curriculum map.
+  The overview links still work when scripts are disabled.
 - `assets/catalog.js` indexes the school and the public Solutions and Network destinations.
   Refresh its entries when the linked catalogs change. Prices remain on Solutions.
 - `assets/cases.js` and `assets/cases.css` support the five English practice cases.
@@ -26,5 +28,15 @@ The school preserves their review notes and keeps calculators and practice activ
 The learning materials are free. Optional paid work and referrals link to their respective sites.
 Read the source notes before relying on a guide. The case studies use fictional numbers.
 
-Run `python3 -IB tools/check.py` to check local assets, fragment targets, search destinations
-and the homepage cases. The Bricolage Grotesque license is in `assets/OFL.txt`.
+## Update the curriculum map
+
+After editing the English lessons, capstone or activities, run
+`python3 -IB tools/build_curriculum.py` and commit the regenerated `assets/curriculum-data.js`.
+The generator uses Python's `lxml` package. Run it with `--check` to detect stale data.
+Word counts cover instructional blocks, excluding practice and sources. The map connects each
+capstone task to the lessons it cites and includes activity links found in either direction.
+Review the overview totals in `index.html` and task labels in `assets/curriculum.js` when the
+course structure changes.
+
+Run `python3 -IB tools/check.py` to check local assets, fragment targets, map relationships,
+search destinations and the homepage cases. The Bricolage Grotesque license is in `assets/OFL.txt`.

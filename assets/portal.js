@@ -3,7 +3,8 @@
 const root=document.getElementById('impact-guide');
 const one=q=>root.querySelector(q),all=q=>Array.from(root.querySelectorAll(q));
 const names=['School','Solutions','Network'];
-const catalog = impactCatalog;
+const catalog = impactCatalog.concat(schoolCurriculum.lessons.map(lesson=>
+ [0, 'Lesson', lesson.title, lesson.summary, lesson.path, lesson.code]));
 const facts=[
  ['48 guides','4 open questions','3 drafts','48 resources','Planned','Concept'],
  ['90 listings','In progress','7 bundles','12 plans','4 steps','15–20 min'],
@@ -18,7 +19,7 @@ const intro=[
 // Card name, summary, expanded title and copy, two label/path pairs and illustration name.
 const areas=[
  [
- ['Academy','Why quote $162 for a clean with $18 in supplies?','What should Rosa charge?','Rosa counts her time, supplies and a share of monthly bills. Try her fictional numbers below. The school has 48 guides and a 12-lesson foundation course.','Read the pricing guide','academy/guides/price-a-job.html#worked-example','Browse the Academy','academy/index.html','book'],
+ ['Academy','Why quote $162 for a clean with $18 in supplies?','What should Rosa charge?','Rosa counts her time, supplies and a share of monthly bills. Try her fictional numbers below. Choose from 48 lessons across seven courses, 48 practical guides and one foundation capstone.','Read the pricing guide','academy/guides/price-a-job.html#worked-example','Browse the Academy','academy/index.html','book'],
  ['Research','Do written exclusions reduce disputes?','How would you test that?','Does Dana expect carpet shampooing to be included? First define a dispute. Compare similar jobs quoted with and without written exclusions over the same period. This is an open question. No results have been published.','Read the question','research/index.html#q2','See the research method','research/index.html','lens'],
  ['Blueprints','When should an invoice reminder stop?','Build a financial system','Stop reminders after payment and pause them during a dispute. Test the routine before using it with customers. The three draft blueprints are available to read and still need testing in a real business.','Follow the money','blueprints/financial-system.html','All blueprints','blueprints/index.html','plan'],
  ['Resource Library','Can I cover my bills if a customer pays late?','Will there be enough cash next month?','Enter your opening balance, when customers will pay and when bills are due. The cash-flow sheet flags weeks below a minimum you choose. A late payment can change the forecast.','Get the cash-flow sheet','library/index.html#twelve-week-cash-flow','All resources','library/index.html','folder'],
@@ -381,6 +382,12 @@ function place(){
  if(items[end].nextElementSibling!==detail)items[end].after(detail);
 }
 function openStory(id){
+ if(id==='curriculum'||id==='cm-capstone'){
+  if(site!==0)selectSite(0);
+  if(id==='cm-capstone')curriculumMap.show('capstone');
+  else curriculumMap.overview();
+  return;
+ }
  const story=document.getElementById(id);
  if(id==='model'){
   story.querySelector('input:checked').focus({preventScroll:true});
@@ -472,4 +479,5 @@ selectSite(0);
 chooseTopic(0);
 study(false);
 new ResizeObserver(()=>{dots();place()}).observe(hero);
+if (location.hash === '#cm-capstone') curriculumMap.show('capstone');
 })();

@@ -9,7 +9,10 @@
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/portal.css">
 <link rel="stylesheet" href="assets/cases.css">
+<link rel="stylesheet" href="assets/curriculum.css">
 <script defer src="assets/catalog.js"></script>
+<script defer src="assets/curriculum-data.js"></script>
+<script defer src="assets/curriculum.js"></script>
 <script defer src="assets/portal.js"></script>
 <script defer src="assets/cases.js"></script>
 <noscript><style>
@@ -36,6 +39,7 @@
   <div class="icopy">
    <h1 aria-live="polite"><span>Step inside a</span>small business.</h1>
    <p>Learn for free as you price a job with Rosa and manage the morning rush at Kofi’s bakery.</p>
+   <a class="cm-jump cursor-interaction" href="#curriculum">Curriculum map ↓</a>
    <div class="iart">
     <a data-scene="0" class="cursor-interaction" href="#model">
      <img width="1536" height="1024" fetchpriority="high" src="assets/kofi-bakery.webp" alt="Kofi’s bakery unfolds from an open book.">
@@ -71,6 +75,82 @@
  <div class="ipages"></div>
  <p class="ilegal">Check each service page for current availability and pricing. Listings marked in development are previews.</p>
 </div>
+<section id="curriculum" class="cm" aria-labelledby="cm-title">
+ <div class="iw">
+  <div class="cm-head">
+   <h2 id="cm-title">Curriculum map</h2>
+   <a class="cm-browse cursor-interaction" href="academy/learn.html" data-map="all">Explore all 48 lessons <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="cm-routes">
+   <div class="cm-line">
+    <header>
+     <svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#book"/></svg>
+     <div><h3>Study a subject</h3><p>7 courses · 48 lessons</p></div>
+    </header>
+    <a class="cursor-interaction" href="academy/learn.html#course-business-of-business" data-map="foundation"><b>12 foundation lessons</b><span>How a business works</span></a>
+    <a class="cursor-interaction" href="academy/capstone/index.html" data-map="capstone"><b>1 foundation capstone</b><span>Apply all 12 in one project</span></a>
+    <a class="cursor-interaction" href="academy/learn.html#course-economics-of-business" data-map="intermediate"><b>36 intermediate lessons</b><span>6 draft courses</span></a>
+   </div>
+   <div class="cm-line cm-work">
+    <header>
+     <svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#folder"/></svg>
+     <div><h3>Solve a problem</h3><p>Start with a job you need to do.</p></div>
+    </header>
+    <a class="cursor-interaction" href="academy/index.html#paths" data-map="paths"><b>7 practical paths</b><span>Pick a business goal</span></a>
+    <a class="cursor-interaction" href="academy/resources.html" data-map="guides"><b>48 guides</b><span>Follow the steps</span></a>
+    <a class="cursor-interaction" href="library/index.html#resources" data-map="tools"><b>48 library resources</b><span>Use a template or tool</span></a>
+   </div>
+  </div>
+  <div class="cm-practice">
+   <strong>Practice along the way</strong>
+   <a href="academy/learn.html#how-a-lesson-works" data-map="practice" class="cursor-interaction">452 practice items</a>
+   <a href="academy/labs/index.html#labs">12 labs</a>
+   <a href="academy/labs/index.html#cases">12 cases</a>
+   <a href="academy/projects.html#applied">17 projects</a>
+  </div>
+  <section class="cm-panel" id="cm-panel" aria-labelledby="cm-panel-title" hidden>
+   <div class="cm-head">
+    <h3 id="cm-panel-title" tabindex="-1"></h3>
+    <button class="cm-close cursor-interaction" type="button" aria-label="Close and return to the curriculum map">Close <span aria-hidden="true">×</span></button>
+   </div>
+   <div id="cm-study" hidden>
+    <p class="cm-note" id="cm-total"></p>
+    <div class="cm-selects">
+     <label>Course<select id="cm-course" class="cursor-interaction"></select></label>
+     <label>Lesson<select id="cm-lesson" class="cursor-interaction"></select></label>
+    </div>
+    <div class="cm-move">
+     <button type="button" class="cursor-interaction" data-step="-1">← Previous</button>
+     <span id="cm-place"></span>
+     <button type="button" class="cursor-interaction" data-step="1">Next →</button>
+    </div>
+    <div class="cm-columns">
+     <article class="cm-feature" aria-live="polite" aria-atomic="true" id="cm-description"></article>
+     <div id="cm-related"></div>
+    </div>
+   </div>
+   <div id="cm-capstone" hidden>
+    <p>What should Odalys do next with her tent and table rental business? Use a year of fictional records to recommend a plan. This project has six tasks that draw on the 12 foundation lessons. You can start before taking any intermediate course.</p>
+    <div class="cm-links">
+     <a href="academy/capstone/dossier.html">Read the business records →</a>
+     <a href="academy/capstone/index.html">Open the capstone →</a>
+     <a href="academy/capstone/your-business.html">Try it on your own business →</a>
+    </div>
+    <div id="cm-tasks"></div>
+    <p class="cm-note">This is an early practice project. It does not award a certificate.</p>
+   </div>
+   <div id="cm-paths" hidden>
+    <p>Choose a goal to see the suggested guides. You can start at any step.</p>
+    <div id="cm-goals"></div>
+   </div>
+   <div id="cm-directory" hidden>
+    <label>Find by topic<input type="search" autocomplete="off" maxlength="100" placeholder="Try pricing, invoices or hiring"></label>
+    <p class="cm-note" aria-live="polite"></p>
+    <div class="cm-directory-list"></div>
+   </div>
+  </section>
+ </div>
+</section>
 <div class="iinside iw" id="divisions" tabindex="-1">
  <div class="isubhead"><h2>Inside the school</h2><span class="istatus">Early edition · under review</span></div>
  <div class="igrid"><a href="academy/index.html">Academy</a><a href="research/index.html">Research</a><a href="blueprints/index.html">Blueprints</a><a href="library/index.html">Resource Library</a><a href="build-log/index.html">Build Log</a><a href="certification/index.html">Certification</a></div>
