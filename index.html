@@ -42,10 +42,10 @@
     <button type="button" class="cursor-interaction">Search</button>
    </div>
    <div class="isuggest">
-    <button type="button" class="cursor-interaction">Pricing</button>
-    <button type="button" class="cursor-interaction">Missed calls</button>
-    <button type="button" class="cursor-interaction">Referrals</button>
-    <button type="button" class="cursor-interaction icompare" data-problem>Compare <span>→</span></button>
+    <button type="button" class="cursor-interaction"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#price"/></svg>Pricing</button>
+    <button type="button" class="cursor-interaction"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>Missed calls</button>
+    <button type="button" class="cursor-interaction"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#partners"/></svg>Referrals</button>
+    <button type="button" class="cursor-interaction icompare" data-problem><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#fork"/></svg>Compare</button>
    </div>
   </div>
   <div class="iart" aria-hidden="true">
@@ -134,7 +134,7 @@
   <div class="isubhead"><h2 id="practice-title">Try a business decision</h2><span class="istatus">Fictional examples · USD</span></div>
   <p class="method">Understand the decision. Apply it to a job. Measure what happens. Improve the next one.</p>
   <details id="pricing" open>
-   <summary><span>01</span>Why did Rosa quote $162 for a three-hour clean?</summary>
+   <summary><svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#estimate"/></svg><span>01</span>Why did Rosa quote $162 for a three-hour clean?</summary>
    <div class="case-body">
     <div>
      <h3>Would $150 be enough?</h3>
@@ -150,12 +150,16 @@
      <label for="hours">Billable hours per month <output id="hours-shown" for="hours">100</output></label>
      <input id="hours" type="range" min="40" max="160" step="5" value="100">
      <div class="buttons"><button type="button" data-hours="60">Try 60 hours</button><button type="button" data-hours="100">Original 100</button></div>
+     <div class="cost-bar" aria-hidden="true">
+      <span class="supplies"></span><span class="time"></span><span class="bills"></span><span class="profit"></span>
+     </div>
      <dl aria-live="polite">
-      <div><dt>Supplies</dt><dd>$18</dd></div>
-      <div><dt>3 hours × $30</dt><dd>$90</dd></div>
-      <div><dt>Share of bills</dt><dd id="overhead">$18</dd></div>
+      <div><dt class="key supplies">Supplies</dt><dd>$18</dd></div>
+      <div><dt class="key time">3 hours × $30</dt><dd>$90</dd></div>
+      <div><dt class="key bills">Share of bills</dt><dd id="overhead">$18</dd></div>
       <div class="subtotal"><dt>Cost of this job</dt><dd id="cost">$126</dd></div>
-      <div><dt>20% margin before fees</dt><dd id="target">$157.50</dd></div>
+      <div><dt class="key profit">Profit at 20% margin</dt><dd id="margin">$31.50</dd></div>
+      <div><dt>Price before card fee</dt><dd id="target">$157.50</dd></div>
       <div><dt>With example card fee</dt><dd id="gross">$161.86</dd></div>
       <div class="total"><dt>Quote</dt><dd id="price">$162</dd></div>
      </dl>
@@ -165,15 +169,15 @@
    <p class="evidence">Early draft · No human or professional review. Rosa includes her time for pricing. Demand and tax treatment are separate questions. <a href="academy/guides/price-a-job.html#prov-h">Source and revision history →</a></p>
   </details>
   <details id="payment">
-   <summary><span>02</span>Dana paid $60. Should Rosa send a reminder?</summary>
+   <summary><svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#invoice"/></svg><span>02</span>Dana paid $60. Should Rosa send a reminder?</summary>
    <div class="case-body">
     <div>
      <h3>Follow the original $162 quote</h3>
      <ol class="stages">
-      <li><b>Informal</b> “I think Dana still owes me.” Did the payment clear? Is there a problem with the work?</li>
-      <li><b>Formal</b> Link quote 0012 to invoice 0007. Record the March 3 clean, the March 17 due date and the $60 payment on March 15.</li>
-      <li><b>Measured</b> $162 less $60 leaves $102. Across several jobs, track on-time payments and reminders sent by mistake.</li>
-      <li><b>Automated</b> Draft a reminder on the due date. Check payments and disputes before anyone sends it.</li>
+      <li><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#speech"/></svg><b>Informal</b> “I think Dana still owes me.” Did the payment clear? Is there a problem with the work?</li>
+      <li><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#list"/></svg><b>Formal</b> Link quote 0012 to invoice 0007. Record the March 3 clean, the March 17 due date and the $60 payment on March 15.</li>
+      <li><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#measure"/></svg><b>Measured</b> $162 less $60 leaves $102. Across several jobs, track on-time payments and reminders sent by mistake.</li>
+      <li><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#repeat"/></svg><b>Automated</b> Draft a reminder on the due date. Check payments and disputes before anyone sends it.</li>
      </ol>
      <p class="case-links"><a href="academy/guides/quote-template.html#worked-example">Read the quote →</a><a href="academy/guides/invoices-that-get-paid.html#worked-example">Check the invoice →</a><a href="library/index.html#who-owes-me">Track balances →</a></p>
     </div>
@@ -186,38 +190,67 @@
       <button type="button" aria-pressed="false" data-invoice="dispute">Disputes the job</button>
      </div>
      <div aria-live="polite">
-      <div data-outcome="partial"><h3>Review the draft</h3><p>Hi Dana, thanks for the $60 payment on March 15. The remaining balance on invoice 0007 is $102, due today. If you’ve already paid the balance or have a question about the cleaning, please let me know. Thank you, Rosa.</p></div>
-      <div data-outcome="paid" hidden><h3>Cancel the reminder</h3><p>Confirm the second payment of $102. Record it against invoice 0007, mark the $0 balance paid and cancel any queued reminders.</p></div>
-      <div data-outcome="dispute" hidden><h3>Pause the reminder</h3><p>Flag the invoice and ask Dana what went wrong. Check the agreed scope together. Record the resolution and confirm the balance before resuming any reminders.</p></div>
+      <div class="payment-track">
+       <div><b id="paid-label">$60 paid</b><span id="balance">$102 due</span></div>
+       <div class="paid-bar" aria-hidden="true"><span id="paid-portion"></span></div>
+      </div>
+      <div data-outcome="partial"><h3><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Review the draft</h3><p>Hi Dana, thanks for the $60 payment on March 15. The remaining balance on invoice 0007 is $102, due today. If you’ve already paid the balance or have a question about the cleaning, please let me know. Thank you, Rosa.</p></div>
+      <div data-outcome="paid" hidden><h3><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#done"/></svg>Cancel the reminder</h3><p>Confirm the second payment of $102. Record it against invoice 0007, mark the $0 balance paid and cancel any queued reminders.</p></div>
+      <div data-outcome="dispute" hidden><h3><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#pause"/></svg>Pause the reminder</h3><p>Flag the invoice and ask Dana what went wrong. Check the agreed scope together. Record the resolution and confirm the balance before resuming any reminders.</p></div>
      </div>
     </div>
    </div>
    <p class="evidence">Practice only. No message is sent. <a href="blueprints/financial-system.html#validation-procedure">Test the system with sample records →</a></p>
   </details>
   <details id="intro">
-   <summary><span>03</span>Who can handle the part of the job Rosa doesn’t do?</summary>
+   <summary><svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#introduce"/></svg><span>03</span>Who can handle the part of the job Rosa doesn’t do?</summary>
    <div class="case-body">
     <div><h3>Check what Dana agreed to</h3><p>Dana wants the carpet shampooed. Rosa’s quote excludes that work. Rosa can offer a specialist’s public contact details, or ask Dana’s permission to make an introduction.</p><p>Next month, count introductions, conversations and booked jobs separately. A conversation may never turn into a sale.</p></div>
-    <div class="slip"><h3>Ask before sharing</h3><p>“Carpet shampooing is outside my quote. Would you prefer the cleaner’s number, or may I share your name and phone number with them so they can call you?”</p><p class="case-links"><a href="library/index.html#referral-note">Use a referral note →</a><a href="https://lasting-oasis.github.io/ImpactBusinessNetwork/directory.html">Find a partner →</a><a href="https://lasting-oasis.github.io/impact-business-solutions/#s30">Compare paid outreach →</a></p></div>
+    <div class="slip">
+     <h3>Ask before sharing</h3>
+     <dl class="routes">
+      <div><dt><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>Dana calls</dt><dd>Give her the specialist’s public number.</dd></div>
+      <div><dt><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#partners"/></svg>Rosa introduces</dt><dd>Get Dana’s permission to share her details.</dd></div>
+     </dl>
+     <p>“Carpet shampooing is outside my quote. Would you prefer the cleaner’s number, or may I share your name and phone number with them so they can call you?”</p><p class="case-links"><a href="library/index.html#referral-note">Use a referral note →</a><a href="https://lasting-oasis.github.io/ImpactBusinessNetwork/directory.html">Find a partner →</a><a href="https://lasting-oasis.github.io/impact-business-solutions/#s30">Compare paid outreach →</a></p></div>
    </div>
    <p class="evidence">Does listing exclusions reduce disputes? This remains an open question. <a href="research/index.html#q2">See the proposed test →</a></p>
   </details>
   <details id="missed">
-   <summary><span>04</span>Which missed calls need a reply?</summary>
+   <summary><svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#phone"/></svg><span>04</span>Which missed calls need a reply?</summary>
    <div class="case-body">
     <div><h3>Start with a week of calls</h3><p>Rosa sorts missed calls into new inquiries, existing customers, duplicates and wrong numbers. One person calling three times is one inquiry. A customer with a complaint needs a person to call back.</p><p>Count how many genuine inquiries received a useful reply, how long that took and how often someone had to correct a message.</p></div>
-    <div class="slip"><h3>Try a reply for a new inquiry</h3><p>“Thanks for calling Rosa’s Cleaning. What kind of cleaning do you need, and which day works for you?”</p><p>Check permission before texting. If Rosa is booked, ask before making a referral.</p><p class="case-links"><a href="library/index.html#missed-call-replies">Get replies and a tally →</a><a href="https://lasting-oasis.github.io/impact-business-solutions/#s36">See text-back setup →</a><a href="https://lasting-oasis.github.io/ImpactBusinessNetwork/#network">How referrals work →</a></p></div>
+    <div class="slip">
+     <div class="call-count">
+      <span><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>3 calls</span><span><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#caller"/></svg>1 caller</span><span><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#speech"/></svg>1 inquiry</span>
+     </div>
+     <h3>Try a reply for a new inquiry</h3><p>“Thanks for calling Rosa’s Cleaning. What kind of cleaning do you need, and which day works for you?”</p><p>Check permission before texting. If Rosa is booked, ask before making a referral.</p><p class="case-links"><a href="library/index.html#missed-call-replies">Get replies and a tally →</a><a href="https://lasting-oasis.github.io/impact-business-solutions/#s36">See text-back setup →</a><a href="https://lasting-oasis.github.io/ImpactBusinessNetwork/#network">How referrals work →</a></p></div>
    </div>
   </details>
   <details id="bakery">
-   <summary><span>05</span>What did the unsold loaves cost Kofi?</summary>
+   <summary><svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#bread"/></svg><span>05</span>What did the unsold loaves cost Kofi?</summary>
    <div class="case-body">
-    <div><h3>Choose the right count</h3><p>Kofi spends $600 on ingredients for 500 loaves and sells 444. Each loaf costs $1.20 in ingredients to bake. The 56 unsold loaves used $67.20 of that batch.</p><p>To recover the full ingredient bill from 444 sales, Kofi needs about $1.35 per loaf sold, before labor and other costs. Before baking less, record when he sells out and how many people ask for bread after that.</p><p class="case-links"><a href="academy/guides/price-a-job.html#an-item-made-in-batches-kofi-s-loaf">Read Kofi’s example →</a><a href="library/index.html#price-sheet">Open the price sheet →</a></p></div>
+    <div><h3>Choose the right count</h3><p>Kofi spends $600 on ingredients for 500 loaves and sells 444. Each loaf costs $1.20 in ingredients to bake. The 56 loaves he gave away at closing used $67.20 worth of ingredients.</p><p>To recover the full ingredient bill from 444 sales, Kofi needs about $1.35 per loaf sold, before labor and other costs. Before baking less, record when he sells out and how many people ask for bread after that.</p><p class="case-links"><a href="academy/guides/price-a-job.html#an-item-made-in-batches-kofi-s-loaf">Read Kofi’s example →</a><a href="library/index.html#price-sheet">Open the price sheet →</a></p></div>
     <div class="slip">
-     <span class="receipt-title">Kofi’s bakery <span>One batch</span></span>
+     <span class="receipt-title">Kofi’s bakery <span>One month</span></span>
      <label for="sold">Loaves sold <output id="sold-shown" for="sold">444</output></label>
      <input id="sold" type="range" min="1" max="500" value="444">
      <div class="buttons"><button type="button" data-sold="500">Sell out</button><button type="button" data-sold="444">Original 444</button></div>
+     <figure class="batch">
+      <svg viewBox="0 0 360 32" aria-hidden="true">
+       <defs>
+        <g id="loaf-picture">
+         <path d="M5 15C-2 7 9 2 18 2S38 7 31 15L30 27Q18 31 6 27Z" stroke-width="1.8" stroke="currentColor"/>
+         <path d="M11 8L14 13M17 7L20 12M23 8L26 13M7 23Q18 26 29 23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <pattern id="loaf-row" width="36" height="32" patternUnits="userSpaceOnUse"><use href="#loaf-picture" fill="#f1f3fc" color="#78829e"/></pattern>
+        <pattern id="sold-row" width="36" height="32" patternUnits="userSpaceOnUse"><use href="#loaf-picture" fill="#ffdb1f" color="#101839"/></pattern>
+       </defs>
+       <rect width="360" height="32" fill="url(#loaf-row)"/>
+       <rect id="sold-row-width" width="88.8%" height="32" fill="url(#sold-row)"/>
+      </svg>
+      <figcaption><span>1 icon = 50 loaves</span><b id="sold-share">88.8% sold</b></figcaption>
+     </figure>
      <dl aria-live="polite"><div><dt>Unsold loaves</dt><dd id="unsold">56</dd></div><div><dt>Ingredients in unsold loaves</dt><dd id="waste">$67.20</dd></div><div class="total"><dt>Per sale</dt><dd id="per-loaf">$1.35</dd></div></dl>
     </div>
    </div>
@@ -229,10 +262,10 @@
  <div class="iw">
   <div class="isubhead"><h2>One problem. Three paths.</h2><button class="iret cursor-interaction" hidden>Back to sections ↑</button></div>
   <div role="group" aria-label="Choose a business problem" class="ipicks">
-   <button class="cursor-interaction" aria-pressed="true">Quotes take too long</button>
-   <button class="cursor-interaction" aria-pressed="false">I miss calls</button>
-   <button class="cursor-interaction" aria-pressed="false">I need local customers</button>
-   <button class="cursor-interaction" aria-pressed="false">I want more referrals</button>
+   <button class="cursor-interaction" aria-pressed="true"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#quote"/></svg>Quotes take too long</button>
+   <button class="cursor-interaction" aria-pressed="false"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>I miss calls</button>
+   <button class="cursor-interaction" aria-pressed="false"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#map"/></svg>I need local customers</button>
+   <button class="cursor-interaction" aria-pressed="false"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#partners"/></svg>I want more referrals</button>
   </div>
   <div class="iroutes" aria-live="polite"></div>
   <div class="iquick"><b>Want to test this in your business?</b><button class="cursor-interaction" aria-expanded="false" aria-controls="im-example">Try the four stages ↓</button></div>

@@ -12,6 +12,10 @@
     const gross = (target + 0.15) / (1 - 0.026);
     amount('overhead', overhead);
     amount('cost', cost);
+    amount('margin', target - cost);
+    const bar = byId('pricing').querySelector('.cost-bar');
+    bar.style.setProperty('--bills', overhead);
+    bar.style.setProperty('--profit', target - cost);
     amount('target', target);
     amount('gross', gross);
     amount('price', Math.ceil(gross));
@@ -22,6 +26,9 @@
   }
 
   function bakery(sold) {
+    const percent = sold / 5 + '%';
+    byId('sold-row-width').setAttribute('width', percent);
+    byId('sold-share').textContent = percent + ' sold';
     byId('unsold').textContent = 500 - sold;
     amount('waste', (500 - sold) * 1.2);
     amount('per-loaf', 600 / sold);
@@ -49,6 +56,11 @@
   const choices = book.querySelectorAll('[data-invoice]');
   choices.forEach(button => button.addEventListener('click', () => {
     choices.forEach(choice => choice.setAttribute('aria-pressed', String(choice === button)));
+    const paid = button.dataset.invoice === 'paid' ? 162 : 60;
+    byId('paid-portion').style.width = (paid / 162 * 100) + '%';
+    byId('paid-label').textContent = '$' + paid + ' paid';
+    byId('balance').textContent = button.dataset.invoice === 'dispute'
+      ? '$102 under review' : '$' + (162 - paid) + ' due';
     book.querySelectorAll('[data-outcome]').forEach(result => {
       result.hidden = result.dataset.outcome !== button.dataset.invoice;
     });

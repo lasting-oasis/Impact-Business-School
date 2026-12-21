@@ -15,31 +15,31 @@ const intro=[
  ['Name the problem.','See the price.','Compare what’s included, what to bring and the starting price. Request a written quote for your job.','Inside Solutions','90 listings · 7 bundles'],
  ['Meet owners.','Share work.','Find local businesses to work with or list yours for free. Ask before sharing a customer’s details.','Inside Network','Free membership · enrollment open']
 ];
-// Card name, summary, expanded title and copy, two label/path pairs and icon index.
+// Card name, summary, expanded title and copy, two label/path pairs and illustration name.
 const areas=[
  [
- ['Academy','Why quote $162 for a clean with $18 in supplies?','What should Rosa charge?','Rosa counts her time, supplies and a share of monthly bills. Try her fictional numbers below. The school has 48 guides and a 12-lesson foundation course.','Read the pricing guide','academy/guides/price-a-job.html#worked-example','Browse the Academy','academy/index.html',0],
- ['Research','Do written exclusions reduce disputes?','How would you test that?','Does Dana expect carpet shampooing to be included? First define a dispute. Compare similar jobs quoted with and without written exclusions over the same period. This is an open question. No results have been published.','Read the question','research/index.html#q2','See the research method','research/index.html',1],
- ['Blueprints','When should an invoice reminder stop?','Build a financial system','Stop reminders after payment and pause them during a dispute. Test the routine before using it with customers. The three draft blueprints are available to read and still need testing in a real business.','Follow the money','blueprints/financial-system.html','All blueprints','blueprints/index.html',2],
- ['Resource Library','Can I cover my bills if a customer pays late?','Will there be enough cash next month?','Enter your opening balance, when customers will pay and when bills are due. The cash-flow sheet flags weeks below a minimum you choose. A late payment can change the forecast.','Get the cash-flow sheet','library/index.html#twelve-week-cash-flow','All resources','library/index.html',3],
- ['Build Log','How will we know if a lesson is clear?','Could readers explain the $162 quote?','A proposed test asks five first-time owners to explain the cost, target and quote without hints. No test results or log entries have been published.','Read the proposed test','build-log/index.html#reader-test','Open the Build Log','build-log/index.html',4],
- ['Certification','Could you price an unfamiliar job and explain it?','How could someone show their skills?','The proposal distinguishes finishing a lesson from demonstrating a skill in an unfamiliar situation. No assessments or credentials are offered.','Compare the four levels','certification/index.html#four-different-things-that-can-be-confused','Read the proposal','certification/index.html',5]
+ ['Academy','Why quote $162 for a clean with $18 in supplies?','What should Rosa charge?','Rosa counts her time, supplies and a share of monthly bills. Try her fictional numbers below. The school has 48 guides and a 12-lesson foundation course.','Read the pricing guide','academy/guides/price-a-job.html#worked-example','Browse the Academy','academy/index.html','book'],
+ ['Research','Do written exclusions reduce disputes?','How would you test that?','Does Dana expect carpet shampooing to be included? First define a dispute. Compare similar jobs quoted with and without written exclusions over the same period. This is an open question. No results have been published.','Read the question','research/index.html#q2','See the research method','research/index.html','lens'],
+ ['Blueprints','When should an invoice reminder stop?','Build a financial system','Stop reminders after payment and pause them during a dispute. Test the routine before using it with customers. The three draft blueprints are available to read and still need testing in a real business.','Follow the money','blueprints/financial-system.html','All blueprints','blueprints/index.html','plan'],
+ ['Resource Library','Can I cover my bills if a customer pays late?','Will there be enough cash next month?','Enter your opening balance, when customers will pay and when bills are due. The cash-flow sheet flags weeks below a minimum you choose. A late payment can change the forecast.','Get the cash-flow sheet','library/index.html#twelve-week-cash-flow','All resources','library/index.html','folder'],
+ ['Build Log','How will we know if a lesson is clear?','Could readers explain the $162 quote?','A proposed test asks five first-time owners to explain the cost, target and quote without hints. No test results or log entries have been published.','Read the proposed test','build-log/index.html#reader-test','Open the Build Log','build-log/index.html','journal'],
+ ['Certification','Could you price an unfamiliar job and explain it?','How could someone show their skills?','The proposal distinguishes finishing a lesson from demonstrating a skill in an unfamiliar situation. No assessments or credentials are offered.','Compare the four levels','certification/index.html#four-different-things-that-can-be-confused','Read the proposal','certification/index.html','award']
  ],
  [
- ['Services','Browse prices and deliverables for 90 services.','Start with the work you need','Find a service by business area. For example, a website project lists what to bring and what you receive before you request a quote.','Browse services','#services','See website work','#website',3],
- ['AI systems','Preview the seven AI services in development.','Start with one task','Compare assistant setup with organizing the business information an assistant needs. These services are in development. The published ranges are indicative only.','See AI systems','#ai','See assistant setup','#s72',2],
- ['Bundles','Combine booking, missed-call replies and reminders.','Get Booked','A booking page gives customers a way to reserve a slot. A text reply can point missed callers to it, and a reminder can follow before the appointment.','View this bundle','#b3','Compare all bundles','#bundles',0],
- ['Monthly plans','Keep a website updated, backed up and checked.','What needs regular care?','The website care plan covers updates, backups, security, an uptime check and an hour of edits. Compare the monthly work with a one-time change.','See website care','#m1','Compare plans','#plans',4],
- ['How it works','Follow the process from the first call to delivery.','Read the quote before starting','Check what is included, how long it will take and what the deposit covers. Confirm what you pay upfront and when the balance is due.','Read the process','#how-it-works','See the services','#services',5],
- ['Request a call','Bring one task that slows down your business.','What would you like to change?','Write down the task, who does it and the part that takes longest. Bring that example to a 15–20 minute introductory call.','Open the request form','#book','Review the process','#how-it-works',6]
+ ['Services','Browse prices and deliverables for 90 services.','Start with the work you need','Find a service by business area. For example, a website project lists what to bring and what you receive before you request a quote.','Browse services','#services','See website work','#website','services'],
+ ['AI systems','Preview the seven AI services in development.','Start with one task','Compare assistant setup with organizing the business information an assistant needs. These services are in development. The published ranges are indicative only.','See AI systems','#ai','See assistant setup','#s72','chip'],
+ ['Bundles','Combine booking, missed-call replies and reminders.','Get Booked','A booking page gives customers a way to reserve a slot. A text reply can point missed callers to it, and a reminder can follow before the appointment.','View this bundle','#b3','Compare all bundles','#bundles','parcel'],
+ ['Monthly plans','Keep a website updated, backed up and checked.','What needs regular care?','The website care plan covers updates, backups, security, an uptime check and an hour of edits. Compare the monthly work with a one-time change.','See website care','#m1','Compare plans','#plans','calendar'],
+ ['How it works','Follow the process from the first call to delivery.','Read the quote before starting','Check what is included, how long it will take and what the deposit covers. Confirm what you pay upfront and when the balance is due.','Read the process','#how-it-works','See the services','#services','workflow'],
+ ['Request a call','Bring one task that slows down your business.','What would you like to change?','Write down the task, who does it and the part that takes longest. Bring that example to a 15–20 minute introductory call.','Open the request form','#book','Review the process','#how-it-works','phone']
  ],
  [
- ['Directory','Find another business for a job you can share.','Who can take the other part of a job?','If your customer needs work outside your trade, check the member directory for a business that covers the area. Confirm the scope together.','Browse the directory','directory.html','See member benefits','#network',1],
- ['Referrals','Send a customer to a business you trust.','Share a real introduction','Agree on what the customer needs and get permission before sharing their details. A referral is an introduction. The customer still decides whom to hire.','Explore referrals','#network','Find a business','directory.html',7],
- ['Free guides','Use draft guides and tools even before you join.','Learn at your own pace','The Network Academy has 46 draft guides. The separate School edition offers 48 guides. Check the review status of each guide before acting on it.','Browse the guides','#learn','Visit the Academy','academy/',0],
- ['Membership','List a business and choose how to participate.','Join for free','Members can request a directory listing and take part in referrals. Listings are reviewed before they appear. A paid service is optional.','See the form','#join','How it stays free','#free',5],
- ['Levels of help','Compare Found, Growing and Run.','How much do you want to manage?','Found is free. Growing is for systems you operate, while Run offers managed workflows. The paid options require a quote for your business.','Compare levels','#levels','See request options','#ask-form',3],
- ['Referral records','See the proposed rules for counting referrals.','A lead and a payment are different','The planned method distinguishes a confirmed lead, a completed job, a verified payment and self-reported revenue. The detailed counting system is marked coming soon.','Read the proposed rules','#count','What is available now','#network',4]
+ ['Directory','Find another business for a job you can share.','Who can take the other part of a job?','If your customer needs work outside your trade, check the member directory for a business that covers the area. Confirm the scope together.','Browse the directory','directory.html','See member benefits','#network','store'],
+ ['Referrals','Send a customer to a business you trust.','Share a real introduction','Agree on what the customer needs and get permission before sharing their details. A referral is an introduction. The customer still decides whom to hire.','Explore referrals','#network','Find a business','directory.html','introduce'],
+ ['Free guides','Use draft guides and tools even before you join.','Learn at your own pace','The Network Academy has 46 draft guides. The separate School edition offers 48 guides. Check the review status of each guide before acting on it.','Browse the guides','#learn','Visit the Academy','academy/','book'],
+ ['Membership','List a business and choose how to participate.','Join for free','Members can request a directory listing and take part in referrals. Listings are reviewed before they appear. A paid service is optional.','See the form','#join','How it stays free','#free','member'],
+ ['Levels of help','Compare Found, Growing and Run.','How much do you want to manage?','Found is free. Growing is for systems you operate, while Run offers managed workflows. The paid options require a quote for your business.','Compare levels','#levels','See request options','#ask-form','levels'],
+ ['Referral records','See the proposed rules for counting referrals.','A lead and a payment are different','The planned method distinguishes a confirmed lead, a completed job, a verified payment and self-reported revenue. The detailed counting system is marked coming soon.','Read the proposed rules','#count','What is available now','#network','record']
  ]
 ];
 // Each row offers a self-service, paid and referral route for the same decision.
@@ -97,16 +97,8 @@ const logo=i=>'<svg viewBox="0 0 42 38" aria-hidden="true" fill="currentColor"><
  '',
  '<circle cx="30" cy="10" r="1.3"/><circle cx="33" cy="8" r="1.3"/><circle cx="38" cy="5" r="3.6"/>'
 ][i]+'</svg>';
-const icon=i=>'<svg class="ipic" viewBox="0 0 54 45" fill="none" stroke="#08080c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+[
- '<path d="M3 9h46v31H4Z" fill="#1838b4"/><path d="M26 38Q17 32 5 35V5Q18 3 26 9Q37 3 48 5V35Q37 32 26 38Z" fill="white"/><path d="M26 9V38M10 13Q16 12 21 15M10 19Q16 18 21 21M10 25Q16 24 21 27M31 25Q36 22 42 23"/><path d="M33 6V20L38 16L42 18V5Z" fill="#ffdb1f"/>',
- '<circle cx="21" cy="19" r="16" fill="white"/><path d="M32 30L44 42L49 37L36 26Z" fill="#ffdb1f"/><path d="M12 24L18 17L23 21L30 13" stroke="#1838b4" stroke-width="3.3"/><circle cx="30" cy="13" r="2.7" fill="#ffdb1f"/>',
- '<path d="M4 29L26 18L49 29L26 41Z" fill="#1838b4"/><path d="M4 21L26 10L49 21L26 33Z" fill="white"/><path d="M4 13L26 2L49 13L26 25Z" fill="#ffdb1f"/><path d="M16 14L26 9L35 13L25 18Z"/>',
- '<path d="M4 37V7H21L25 12H47V37Z" fill="#1838b4"/><path d="M12 6H37L43 12V36H12Z" fill="white"/><path d="M17 13H30M17 18H26"/><path d="M4 38L9 21H52L46 38Z" fill="#ffdb1f"/>',
- '<rect x="7" y="5" width="32" height="36" rx="3" fill="#1838b4"/><rect x="11" y="3" width="31" height="35" rx="3" fill="white"/><path d="M6 10H14M6 18H14M6 26H14M19 11H33M19 17H27"/><path d="M23 35L25 28L44 9L50 15L31 34Z" fill="#ffdb1f"/><path d="M25 28L31 34M40 13L46 19"/>',
- '<path d="M18 23L12 41L21 37L25 42L30 25M34 23L40 41L32 37L28 42L23 25" fill="#1838b4"/><circle cx="26" cy="17" r="14" fill="#ffdb1f"/><path d="M26 9L29 14L35 15L30 20L31 25L26 22L20 25L21 19L17 15L23 14Z" fill="white"/>',
- '<path d="M6 8Q11 3 17 4L23 15L18 20Q22 29 31 30L36 25L47 31Q48 39 41 42Q10 42 6 8Z" fill="#ffdb1f"/><path d="M29 5Q45 5 46 21M29 11Q39 11 40 21M29 17Q34 17 34 21" stroke="#1838b4" stroke-width="3"/>',
- '<path d="M10 23L41 9M10 23L41 35" stroke-width="3.5"/><circle cx="10" cy="23" r="8" fill="#ffdb1f"/><circle cx="41" cy="9" r="7" fill="#1838b4"/><circle cx="41" cy="35" r="7" fill="white"/>'
-][i]+'</svg>';
+const illustration = name =>
+  '<svg class="scene-art" viewBox="0 0 144 112" aria-hidden="true"><use href="assets/illustrations.svg#'+name+'"/></svg>';
 const arrow='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M4 16L16 4M5 4H16V15"/></svg>';
 const plus='<svg class="iplus" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 10H18M10 2V18"/></svg>';
 const link=(site,path,txt)=>'<a class="ilink" target="_blank" rel="noopener noreferrer" href="'+urls[site]+path+'">'+txt+arrow+'</a>';
@@ -427,7 +419,7 @@ function selectSite(n,area=-1){
  const d=intro[n];
  one('h1').innerHTML='<span>'+d[0]+'</span>'+d[1];one('.icopy p').textContent=d[2];
  one('.iinside h2').textContent=d[3];one('.istatus').textContent=d[4];
- grid.innerHTML=areas[n].map((a,i)=>'<button type="button" class="itile cursor-interaction" aria-expanded="false"><span class="icategory">'+icon(a[8])+'<small>'+facts[n][i]+'</small></span>'+plus+'<b>'+a[0]+'</b><span>'+a[1]+'</span></button>').join('');
+ grid.innerHTML=areas[n].map((a,i)=>'<button type="button" class="itile cursor-interaction" aria-expanded="false">'+illustration(a[8])+'<span class="icategory"><small>'+facts[n][i]+'</small></span>'+plus+'<b>'+a[0]+'</b><span>'+a[1]+'</span></button>').join('');
  all('.itile').forEach((b,i)=>b.onclick=()=>{expand(open===i?-1:i,true)});
 
  expand(area);dots()
@@ -435,7 +427,7 @@ function selectSite(n,area=-1){
 function chooseStage(n){
  stage=n;mark(stages,n);
  const note=cases[topic][n];
- one('.iexample').innerHTML=icon([0,4,1,2][n])+'<div><h3>'+note[0]+'</h3><p>'+note[1]+'</p></div>';
+ one('.iexample').innerHTML=illustration([['estimate','phone','store','introduce'][topic],'journal','lens','workflow'][n])+'<div><h3>'+note[0]+'</h3><p>'+note[1]+'</p></div>';
 }
 function chooseTopic(n){
  topic=n;mark(topics,n);

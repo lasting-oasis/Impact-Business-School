@@ -12,6 +12,9 @@ the ready-to-serve site, including the English and Spanish learning libraries.
 - `assets/catalog.js` indexes the school and the public Solutions and Network destinations.
   Refresh its entries when the linked catalogs change. Prices remain on Solutions.
 - `assets/cases.js` and `assets/cases.css` support the five English practice cases.
+- `assets/illustrations.svg` and `assets/icons.svg` hold the reusable artwork. Use the
+  same symbol for a topic in both languages. `assets/learning-art.css` styles the
+  illustrated guides, course headings, paths and library entries.
 - `academy/`, `research/`, `blueprints/`, `library/`, `build-log/` and `certification/` contain
   the learning material. `es/` includes the existing Spanish edition under review.
 

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- The host supplies the stroke color so each mark works on all three backgrounds. -->
+  <symbol id="price" viewBox="0 0 24 24">
+    <path d="M3 3H12L22 13L13 22L3 12Z"/><circle cx="8" cy="8" r="1.5"/>
+  </symbol>
+  <symbol id="call" viewBox="0 0 24 24">
+    <path d="M4 3H8L10 8L7 10Q9 15 14 17L16 14L21 16V20Q21 22 17 21C10 20 4 14 3 7Q2 3 4 3ZM14 4V10H20M14 10L21 3"/>
+  </symbol>
+  <symbol id="partners" viewBox="0 0 24 24">
+    <circle cx="8" cy="8" r="4"/><path d="M1 20V18Q1 14 8 14Q15 14 15 18V20M15 4Q21 7 15 12M18 14Q23 15 23 20"/>
+  </symbol>
+  <symbol id="quote" viewBox="0 0 24 24">
+    <path d="M5 2H14L19 7V22H5ZM14 2V8H19M9 12H15M9 16H14"/>
+  </symbol>
+  <symbol id="map" viewBox="0 0 24 24">
+    <path d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 1 1 20 10Z"/><circle cx="12" cy="10" r="3"/>
+  </symbol>
+  <symbol id="fork" viewBox="0 0 24 24">
+    <path d="M12 21V15Q12 7 3 7M7 3L3 7L7 11M12 15Q12 7 21 7M17 3L21 7L17 11"/>
+  </symbol>
+  <symbol id="clock" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/><path d="M12 6V12L16 14"/>
+  </symbol>
+  <symbol id="pause" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/><path d="M9 8V16M15 8V16"/>
+  </symbol>
+  <symbol id="done" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/><path d="M8 12L11 15L16 9"/>
+  </symbol>
+  <symbol id="speech" viewBox="0 0 24 24">
+    <path d="M3 4H21V17H11L5 22V17H3ZM7 9H17M7 13H12"/>
+  </symbol>
+  <symbol id="list" viewBox="0 0 24 24">
+    <rect x="4" y="4" width="16" height="18" rx="2"/><rect x="8" y="2" width="8" height="5" rx="1" fill="currentColor"/><path d="M8 12H16M8 16H14"/>
+  </symbol>
+  <symbol id="measure" viewBox="0 0 24 24">
+    <path d="M3 21H21M6 17V12M12 17V8M18 17V3" stroke-width="3"/>
+  </symbol>
+  <symbol id="repeat" viewBox="0 0 24 24">
+    <path d="M4 10V9Q4 5 8 5H20M16 1L20 5L16 9M20 14V15Q20 19 16 19H4M8 15L4 19L8 23"/>
+  </symbol>
+  <symbol id="caller" viewBox="0 0 24 24">
+    <circle cx="12" cy="7" r="4.5"/><path d="M3 21V19Q3 14 12 14Q21 14 21 19V21Z"/>
+  </symbol>
+</svg>

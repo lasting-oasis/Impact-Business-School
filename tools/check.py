@@ -5,6 +5,7 @@ from pathlib import Path
 import posixpath
 import re
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
@@ -33,6 +34,17 @@ def verify(folder):
             html=(folder/name).read_text()
             page.feed(html)
             pages[name]=page
+    targets = {name: page.ids for name, page in pages.items()}
+    for name in ('assets/illustrations.svg', 'assets/icons.svg'):
+        source = (folder / name).read_text()
+        tree = ElementTree.fromstring(source)
+        ids = [el.attrib['id'] for el in tree.iter() if 'id' in el.attrib]
+        if len(ids) != len(set(ids)):
+            raise ValueError(f'Duplicate SVG id in {name}')
+        targets[name] = set(ids)
+        for ref in re.findall(r'(?:href="#|url\(#)([\w-]+)', source):
+            if ref not in targets[name]:
+                raise ValueError(f'Missing definition in {name}: #{ref}')
     def link(name,tag,attr,ref):
         url=urlsplit(ref)
         if url.scheme or url.netloc:
@@ -44,7 +56,7 @@ def verify(folder):
         target=posixpath.normpath(posixpath.join(posixpath.dirname(name),unquote(url.path))) if url.path else name
         if url.path.endswith('/'):
             target=posixpath.join(target,'index.html')
-        if target not in actual or (url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids):
+        if target not in actual or (url.fragment and target in targets and unquote(url.fragment) not in targets[target]):
             raise ValueError(f'Missing destination: {name} -> {ref}')
     for name,page in pages.items():
         for tag,attr,ref in page.links:
