@@ -7,7 +7,10 @@ This is a static website. From this folder, run `python3 -m http.server 8000` an
 [the local homepage](http://localhost:8000/). No build or account is required. The root contains
 the ready-to-serve site, including the English and Spanish learning libraries.
 
-- `index.html` contains the homepage, practice cases and the four-stage illustration.
+- `index.html` contains the homepage, practice cases and a four-stage bakery pickup story.
+- `assets/kofi-bakery.webp`, `assets/studio.webp` and `assets/neighbors.webp` are the
+  three illustrated scenes. The School opens the order story, Solutions opens the service
+  catalog and Network opens the directory panel.
 - `assets/portal.js` and `assets/portal.css` handle navigation, search and comparisons.
 - `assets/catalog.js` indexes the school and the public Solutions and Network destinations.
   Refresh its entries when the linked catalogs change. Prices remain on Solutions.

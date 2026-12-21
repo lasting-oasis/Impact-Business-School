@@ -11,9 +11,9 @@ const facts=[
 ];
 const urls=['./',root.dataset.solutions,root.dataset.network];
 const intro=[
- ['See how a','business works.','Free lessons and tools for running a small business. Practice pricing a job, finding customers and getting paid.','Inside the school','Early edition · under review'],
- ['Name the problem.','See the price.','Compare what’s included, what to bring and the starting price. Request a written quote for your job.','Inside Solutions','90 listings · 7 bundles'],
- ['Meet owners.','Share work.','Find local businesses to work with or list yours for free. Ask before sharing a customer’s details.','Inside Network','Free membership · enrollment open']
+ ['Step inside a','small business.','Learn for free as you price a job with Rosa and manage the morning rush at Kofi’s bakery.','Inside the school','Early edition · under review'],
+ ['Get help with','the next step.','From a new website to a booking system, see what each service includes and what it costs.','Inside Solutions','90 listings · 7 bundles'],
+ ['Meet your','next partner.','Find a nearby business to share work with, or list yours for free and make an introduction.','Inside Network','Free membership · enrollment open']
 ];
 // Card name, summary, expanded title and copy, two label/path pairs and illustration name.
 const areas=[
@@ -382,6 +382,11 @@ function place(){
 }
 function openStory(id){
  const story=document.getElementById(id);
+ if(id==='model'){
+  story.querySelector('input:checked').focus({preventScroll:true});
+  story.scrollIntoView({block:'start'});
+  return;
+ }
  if(!story || !story.closest('.casebook'))return;
  story.open=true;
  story.scrollIntoView({block:'start'});
@@ -415,7 +420,7 @@ function selectSite(n,area=-1){
  mark(menu,n);
  one('[data-logo]').innerHTML=logo(n);one('[data-brand]').textContent='Business '+names[n];
  one('[data-es]').href=urls[n]+'es/';
- all('[data-scene]').forEach((scene,i)=>{scene.style.display=i===n?'inline':'none';scene.removeAttribute('hidden')});
+ all('[data-scene]').forEach(scene=>scene.hidden=Number(scene.dataset.scene)!==n);
  const d=intro[n];
  one('h1').innerHTML='<span>'+d[0]+'</span>'+d[1];one('.icopy p').textContent=d[2];
  one('.iinside h2').textContent=d[3];one('.istatus').textContent=d[4];
@@ -439,6 +444,15 @@ function study(expanded){
  quick.setAttribute('aria-expanded',String(expanded));
  quick.textContent=expanded?'Hide the four stages ↑':'Try the four stages ↓';
 }
+all('.iart a, .pickup-links a').forEach(link=>{
+ link.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  openStory(link.hash.slice(1));
+ };
+});
+one('[data-scene="1"]').onclick=()=>runSearch('',4);
+one('[data-scene="2"]').onclick=()=>expand(0,true);
 menu.forEach((b,n)=>b.onclick=()=>{if(!results.hidden)clearSearch();setBridge(false);if(site!==n){selectSite(n)}});
 topics.forEach((b,n)=>b.onclick=()=>{chooseTopic(n)});
 stages.forEach((b,n)=>b.onclick=()=>{chooseStage(n)});
