@@ -1,0 +1,22 @@
+/* Shared artwork for the English and Spanish editions. */
+.learning-art{display:block;width:6rem;height:auto;flex:none}
+.prose .way .learning-art{margin:0 0 .35rem}
+.prose .situations li{display:grid;grid-template-columns:3.75rem 1fr;column-gap:1rem;align-content:center;border:0;padding:.4rem 0}
+.situations .learning-art{grid-row:1/3;width:100%;align-self:center}
+.prose h2 .learning-art{width:4.4rem;display:inline-block;vertical-align:middle;margin:0 .6rem .16em 0}
+.item-top .learning-art{width:3.5rem;margin-right:.3rem}
+.prose .quick-example{margin:1.5rem 0;padding:.75rem clamp(.8rem,2vw,1.4rem) 1.15rem;border:2px solid var(--ink);border-radius:.5rem;box-shadow:4px 4px var(--ink);background:#f0f4ff;break-inside:avoid}
+.quick-example figcaption{display:flex;gap:1rem;align-items:center;font-size:1.18rem;font-weight:750;line-height:1.2}
+.quick-example figcaption .learning-art{width:clamp(4rem,10vw,6.5rem)}
+.prose .quick-example dl{display:flex;margin:.65rem 0 0;gap:.7rem}
+.quick-example dl>div{display:flex;flex:1;flex-direction:column-reverse;justify-content:end;gap:.4rem;padding:.75rem .2rem 0;border-top:2px solid var(--pen)}
+.quick-example dt{line-height:1.2;font-size:.95rem}
+.quick-example dd{margin:0;font-size:clamp(1.3rem,3vw,1.85rem);line-height:1;letter-spacing:-.035em;font-weight:780;color:var(--pen)}
+@media(max-width:32rem){
+ .prose .quick-example dl{display:grid;gap:.45rem}
+ .quick-example dl>div{flex-direction:row;align-items:center;justify-content:space-between;padding-top:.55rem}
+ .quick-example dd{white-space:nowrap}
+ .prose .situations li{grid-template-columns:3rem 1fr;column-gap:.7rem}
+ .prose h2 .learning-art{width:3.5rem}
+ .item-top .learning-art{width:2.75rem}
+}

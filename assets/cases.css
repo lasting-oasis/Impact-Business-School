@@ -44,3 +44,44 @@
  #impact-guide .casebook .isubhead{align-items:start;display:grid;gap:6px}
  #impact-guide .slip button,#impact-guide .slip input{min-height:44px}
 }
+#impact-guide .casebook .scene-art{width:clamp(66px,8cqw,96px);background:#f1f4ff;border-radius:8px;padding:2px}
+#impact-guide .casebook summary{padding-block:14px}
+#impact-guide .casebook summary span{font-size:15px}
+#impact-guide .stages li{position:relative;padding-left:36px}
+#impact-guide .stages .mark{position:absolute;left:0;top:1px;color:var(--sun);width:23px;height:23px}
+@container(max-width:540px){
+ #impact-guide .casebook .scene-art{width:54px}
+ #impact-guide .casebook summary span{display:none}
+ #impact-guide .casebook summary{gap:10px;font-size:17px}
+}
+
+/* The same marks identify the shares of the price and the matching receipt lines. */
+#impact-guide .cost-bar,#impact-guide .paid-bar{display:flex;border:1.5px solid;border-radius:5px;overflow:hidden;height:21px}
+#impact-guide .cost-bar{margin-top:18px}
+#impact-guide .cost-bar+dl{margin-top:10px}
+#impact-guide .supplies{--paint:#94bbff;--weight:18}
+#impact-guide .time{--paint:var(--royal);--weight:90}
+#impact-guide .bills{--paint:repeating-linear-gradient(-45deg,#fff 0 3px,#344c89 3px 5px);--weight:var(--bills,18)}
+#impact-guide .profit{--paint:var(--sun);--weight:var(--profit,31.5)}
+#impact-guide .cost-bar>span{background:var(--paint);flex:var(--weight) 1 0}
+#impact-guide .cost-bar>span+span{box-shadow:inset 1px 0 #101839}
+#impact-guide .key:before{content:"";display:inline-block;background:var(--paint);width:.72em;height:.72em;border:1px solid;border-radius:3px;margin-right:8px}
+#impact-guide .payment-track{margin-top:20px}
+#impact-guide .payment-track>div:first-child,#impact-guide .batch figcaption{display:flex;flex-wrap:wrap;gap:4px;justify-content:space-between;font-size:15px}
+#impact-guide .paid-bar{margin-top:6px;background:#dbe6ff}
+#impact-guide #paid-portion{background:var(--royal);width:37.037%}
+#impact-guide [data-outcome] h3,#impact-guide .routes dt{display:flex;gap:8px;align-items:center}
+#impact-guide .slip .mark{color:var(--royal);width:1.16em;height:1.16em}
+#impact-guide .slip .routes{margin-block:14px 20px;border-top:1px dashed}
+#impact-guide .slip .routes>div{display:block;border-bottom:1px dashed;padding:12px 0}
+#impact-guide .routes dt{font-weight:700}
+#impact-guide .routes dd{margin:4px 0 0 calc(1.16em + 8px);font-weight:450}
+#impact-guide .call-count{display:flex;align-items:center;justify-content:space-between;font-size:clamp(13px,1.4cqw,16px);font-weight:700}
+#impact-guide .call-count span{display:grid;justify-items:center;gap:6px}
+#impact-guide .call-count .mark{width:28px;height:28px}
+#impact-guide .call-count span+span{position:relative}
+#impact-guide .call-count span+span:before{content:"→";position:absolute;right:calc(100% + clamp(4px,2cqw,30px));color:var(--royal);font-size:19px}
+#impact-guide .slip .batch{margin-top:20px}
+#impact-guide .batch svg{width:100%;margin-bottom:5px}
+#impact-guide .batch figcaption{font-size:14px}
+#impact-guide .batch b,#impact-guide #paid-label{color:var(--royal)}

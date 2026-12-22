@@ -1,6 +1,8 @@
 // Search snapshot of the three public indexes. Prices stay on the service pages.
 // Each row contains site, category, title, description, path and search terms.
 const impactCatalog = [
+  [0, "Academy", "Curriculum map", "Explore 48 lessons, seven courses and seven practical paths.", "#curriculum", "lesson learning courses foundation curriculum study learn"],
+  [0, "Project", "Foundation capstone", "Use six tasks to make a plan for Odalys’s rental business.", "#cm-capstone", "projects capstone dossier six tasks capstones"],
   [0, "Guide", "A cash-flow sheet for the next twelve weeks", "", "academy/guides/twelve-week-cash-flow.html", "Twelve-week cash-flow sheet"],
   [0, "Guide", "Invoices that get paid, and reminders that stop on time", "", "academy/guides/invoices-that-get-paid.html", "Who owes me (receivables list)"],
   [0, "Guide", "Keep the books in an hour a week", "", "academy/guides/weekly-books.html", "Weekly books"],
@@ -222,5 +224,6 @@ const impactCatalog = [
   [0, "Practice", "Dana paid $60. Should Rosa send a reminder?", "Compare a partial payment, a paid invoice and a dispute.", "#payment", "invoice paid debt"],
   [0, "Practice", "Who can take the rest of the job?", "Ask before introducing Dana to a carpet cleaner.", "#intro", "referrals quote exclusions permission"],
   [0, "Practice", "Which missed calls need a reply?", "Sort a week of missed calls and test a response.", "#missed", "leads customer phone"],
-  [0, "Practice", "Kofi’s bakery and the unsold loaves", "Compare the cost per loaf baked and per loaf sold.", "#bakery", "waste inventory stock price ingredients"]
+  [0, "Practice", "Kofi’s bakery and the unsold loaves", "Compare the cost per loaf baked and per loaf sold.", "#bakery", "waste inventory stock price ingredients"],
+  [0, "Practice", "Why are pickups running late?", "Follow a café order through four stages at Kofi’s bakery.", "#model", "pickup delays reminders informal formal measured automated orders"]
 ];
