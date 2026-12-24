@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -520,7 +513,7 @@ Lines added or changed:</code></pre>
 <h2 id="sources-and-references">Sources and references</h2>
 <ul><li><a href="https://www.osha.gov/hazcom" rel="noopener" class="out">OSHA: Hazard communication</a> (opened through a fetch tool on 7 December 2026, which returned a copy stored on 6 December: employers with hazardous chemicals in their workplaces must have labels and safety data sheets for exposed workers and train them; the text read sets no minimum number of workers and does not say who counts as an employee)</li><li><a href="https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf" rel="noopener" class="out">NIOSH and OSHA: Protecting workers who use cleaning chemicals</a> (opened on 7 December 2026, copy stored on 3 December; the training sentence was checked again on 9 December 2026, when the fetch tool returned a copy retrieved on 7 December: a 2012 information sheet written for employers, advisory and not a standard; it says "This training must be provided BEFORE the worker begins using the cleaner" and warns about mixing bleach and ammonia products)</li><li><a href="https://nationalaglawcenter.org/state-compilations/cottage-food-laws/" rel="noopener" class="out">National Agricultural Law Center: cottage food laws</a> (opened on 7 December 2026, with no copy date given by the fetch tool: each state sets its own rules for food made for sale, they differ widely and change, and the FDA Food Code is not binding on states; the article is undated on the page and refers to the 2025 legislative session; it is background, not a statement of any state’s rule)</li><li><a href="../../academy/lessons/processes-and-systems.html">Processes and systems</a>, <a href="../../academy/lessons/functions.html">The functions of a business</a> and <a href="../../academy/lessons/selling-and-delivering.html">Selling and delivering are different jobs</a></li><li>A page on a checklist study in medicine was searched for but its text could not be opened on 7 December 2026, so no claim in this guide rests on it. No state or local rule, product label or safety data sheet was read.</li></ul>
 <h2 id="if-you-want-help">If you want help</h2>
-<p>If you would rather have someone watch your jobs and write the procedures with you, with photos, that is professional work, offered among others by Impact Business Solutions. Nothing in this guide depends on it: a notebook, a person for the practice run and an hour for each job are the whole method.</p>
+<p>If you would rather have someone watch your jobs and write the procedures with you, with photos, that is professional work. Nothing in this guide depends on it: a notebook, a person for the practice run and an hour for each job are the whole method.</p>
 <nav class="pager" aria-labelledby="pp-grow-past-yourself"><p class="pathpos" id="pp-grow-past-yourself">Step 1 of 6 in <a href="../../academy/paths/grow-past-yourself.html">Grow past yourself</a></p><a rel="next" href="../../academy/guides/customer-contact-list.html">A simple contact list of every customer →</a></nav>
     </article>
     <aside class="side" aria-label="About this page">
@@ -533,7 +526,7 @@ Lines added or changed:</code></pre>
 
 
 <section class="panel"><h2>In these paths</h2><ul><li><a href="../../academy/paths/grow-past-yourself.html">Grow past yourself</a> (step 1 of 6)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>The Impact Business Network Academy’s draft material, as published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>AI-written (by an AI agent) on 7 December 2026 as a revision of the original Academy tutorial, whose own AI-simulated reviews of 4 December are not a human review. Revised the same day (r2) after an independent AI review, which is not a human or professional review: the practice run keeps untrained people off hazardous products and keeps food from it unsold, the food lines come from the rules that apply to you and not only a permit, and the example re-tests with someone new. Revised again on 9 December 2026 (r3) by an AI agent after a further independent AI re-check (not a human review), to fix wording: the safety sheet’s training sentence, the practice-run example, the Date and Form lines on Rosa’s page, the fuller test record, one reworded common mistake and the sources’ copy dates. Revised on 9 December 2026 (r4) by an AI agent after another independent AI re-check (not a human review): the practice-run rule now speaks of hazardous products, the example says Rosa’s sister reads the label of each other product before using it and that the friend in the third run reads the oven steps aloud while Rosa does them, and the OSHA source line’s copy dates were made to agree; no person reviewed this revision. No person has reviewed this guide, and no cleaning professional, baker, safety professional or attorney has read its safety and food-rule notes. Three outside pages were opened through a fetch tool on 7 December 2026, which returned stored copies for the two OSHA pages (stored on 6 and 3 December) and no copy date for the page from the National Agricultural Law Center; no product label, safety data sheet, state rule or local rule was read. The five-part frame comes from lesson BB8. The choice of jobs, the counts from the practice runs and the rule for choosing between a checklist and a procedure are IBR’s own and untested: nobody has written and tested three procedures this way and reported back. Revision r5, 18 December 2026, by an AI agent: Kofi’s made-up stall is now said to sell bread, as his story’s model has it (loaves only); nothing else changed. No person has reviewed this change.</dd><dt>IBR revision</dt><dd>r5, 18 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>OP1</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>Academy draft material published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>AI-written (by an AI agent) on 7 December 2026 as a revision of the original Academy tutorial, whose own AI-simulated reviews of 4 December are not a human review. Revised the same day (r2) after an independent AI review, which is not a human or professional review: the practice run keeps untrained people off hazardous products and keeps food from it unsold, the food lines come from the rules that apply to you and not only a permit, and the example re-tests with someone new. Revised again on 9 December 2026 (r3) by an AI agent after a further independent AI re-check (not a human review), to fix wording: the safety sheet’s training sentence, the practice-run example, the Date and Form lines on Rosa’s page, the fuller test record, one reworded common mistake and the sources’ copy dates. Revised on 9 December 2026 (r4) by an AI agent after another independent AI re-check (not a human review): the practice-run rule now speaks of hazardous products, the example says Rosa’s sister reads the label of each other product before using it and that the friend in the third run reads the oven steps aloud while Rosa does them, and the OSHA source line’s copy dates were made to agree; no person reviewed this revision. No person has reviewed this guide, and no cleaning professional, baker, safety professional or attorney has read its safety and food-rule notes. Three outside pages were opened through a fetch tool on 7 December 2026, which returned stored copies for the two OSHA pages (stored on 6 and 3 December) and no copy date for the page from the National Agricultural Law Center; no product label, safety data sheet, state rule or local rule was read. The five-part frame comes from lesson BB8. The choice of jobs, the counts from the practice runs and the rule for choosing between a checklist and a procedure are IBR’s own and untested: nobody has written and tested three procedures this way and reported back. Revision r5, 18 December 2026, by an AI agent: Kofi’s made-up stall is now said to sell bread, as his story’s model has it (loaves only); nothing else changed. No person has reviewed this change.</dd><dt>IBR revision</dt><dd>r5, 18 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>OP1</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -541,12 +534,8 @@ Lines added or changed:</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">The Impact family</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Paid services for small businesses. Compare scope and starter prices.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Free business listings and local referrals. Managed workflows are optional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lessons, tools and open questions. No purchase or membership required.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
+    <p class="rev">Source for the adapted material · Impact Business Network Academy, 5 December 2026.</p>
     <p class="contact" id="contact">Contact: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r5, prepared 18 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>

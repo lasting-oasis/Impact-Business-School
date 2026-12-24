@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -395,7 +388,7 @@ Volver a mirar el: __________   Entonces: cuentas ____   con dos pasos activado 
 <p>Todas se abrieron mediante una herramienta de consulta el 9 de diciembre de 2026, que devuelve una copia almacenada con anterioridad; la hora de la copia se indica donde la herramienta la dio. La herramienta de consulta leyó los primeros 100,000 de los 120,000 caracteres de la página del NIST, así que nada aquí se apoya en los últimos 20,000.</p>
 <ul><li><a href="https://www.cisa.gov/require-strong-passwords" rel="noopener" class="out">CISA: Require strong passwords</a> (16 caracteres, únicas, un buen administrador crea, guarda y rellena contraseñas, y usted recuerda una sola contraseña fuerte; sin fecha en la página; hora de la copia no dada)</li><li><a href="https://www.cisa.gov/require-multifactor-authentication" rel="noopener" class="out">CISA: Require multifactor authentication</a> (empezar por los usuarios más en riesgo y por el correo y el almacenamiento de archivos; cualquier MFA es mejor que ninguna; un código por mensaje de texto o por correo es lo más simple, una aplicación de autenticación es más segura, las tarjetas inteligentes y las llaves de seguridad FIDO son resistentes al phishing; sin fecha en la página; hora de la copia no dada)</li><li><a href="https://www.cisa.gov/secure-your-business" rel="noopener" class="out">CISA: Secure your business</a> (los cuatro pasos básicos; sin fecha en la página; hora de la copia no dada)</li><li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html" rel="noopener" class="out">NIST: digital identity guidelines, authentication and authenticator management</a> (escrita para los servicios que verifican contraseñas, no para dueños; las reglas de longitud, sin cambio periódico, administradores y autorrelleno permitidos y se aconseja permitir pegar, un cambio exigido ante evidencia de compromiso, y los códigos de recuperación guardados como un secreto de consulta típico; leída de nuevo el 10 de diciembre de 2026; copia almacenada el 9 de diciembre de 2026, 14:08 UTC)</li><li><a href="https://www.ftc.gov/business-guidance/small-businesses/cybersecurity" rel="noopener" class="out">FTC: cybersecurity for small business (ciberseguridad para pequeñas empresas)</a> (exigir autenticación multifactor para la información sensible; nunca reutilizar contraseñas ni compartirlas por teléfono, mensaje de texto o correo; página modificada por última vez el 5 de diciembre de 2025; copia almacenada el 9 de diciembre de 2026, 04:25 UTC)</li><li><a href="https://www.ftc.gov/business-guidance/small-businesses/cybersecurity/basics" rel="noopener" class="out">FTC: cybersecurity basics (conceptos básicos de ciberseguridad)</a> (al menos 12 caracteres; nunca reutilizar contraseñas; exigir autenticación multifactor para las áreas con información sensible; la página no muestra fecha; leída de nuevo el 10 de diciembre de 2026; hora de la copia no dada)</li><li>Las lecciones <a href="../../academy/lessons/processes-and-systems.html">Procesos y sistemas</a> (control interno, punto único de falla) y <a href="../../academy/lessons/measure-improve-automate.html">Medir, mejorar y dónde encaja la tecnología</a></li></ul>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Si quiere que alguien configure las cuentas de un equipo, ese es un trabajo que ofrece, entre otros, Impact Business Solutions. Nada en esta guía depende de ello, y la lista de verificación es suya para conservarla.</p>
+<p>Si quiere que alguien configure las cuentas de un equipo, ese es un trabajo. Nada en esta guía depende de ello, y la lista de verificación es suya para conservarla.</p>
 <nav class="pager" aria-labelledby="pp-set-up-your-tools"><p class="pathpos" id="pp-set-up-your-tools">Paso 2 de 5 en <a href="../../academy/paths/set-up-your-tools.html">Configure sus herramientas</a></p><a rel="prev" href="../../academy/guides/choose-your-core-tools.html">← Elija sus herramientas básicas en una sola página</a><a rel="next" href="../../academy/guides/business-email-on-your-domain.html">Configure el correo del negocio en su propio dominio →</a></nav>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -408,7 +401,7 @@ Volver a mirar el: __________   Entonces: cuentas ____   con dos pasos activado 
 
 
 <section class="panel"><h2>En estas rutas</h2><ul><li><a href="../../academy/paths/set-up-your-tools.html">Configure sus herramientas</a> (paso 2 de 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 5 de diciembre de 2026), y cambiada de nuevo el 10 de diciembre de 2026 por un agente de IA después de una segunda verificación de IA de la primera versión: se corrigieron las oraciones sobre pegar y sobre la mezcla de caracteres de la FTC, y el consejo sobre los códigos impresos ahora cubre un juego perdido. Cada página externa mencionada abajo se abrió mediante una herramienta de consulta el 9 de diciembre de 2026, y la página del NIST y la página de conceptos básicos de la FTC se abrieron de nuevo el 10 de diciembre de 2026; la herramienta devuelve una copia almacenada con anterioridad, y la hora de cada copia se indica donde la herramienta la dio. El consejo sobre contraseñas y el inicio de sesión en dos pasos sigue las páginas de CISA, la FTC y el NIST tal como se citan. El consejo sobre dónde guardar los códigos de recuperación impresos, y sobre un juego perdido, es razonamiento propio de IBR, y ninguna de las páginas leídas lo da. No se repasó la configuración de ningún administrador de contraseñas ni cuenta: el agente no tiene ninguno. Ninguna persona ha revisado esta guía ni el cambio, ningún profesional de seguridad la ha leído, y nadie la ha seguido en una cuenta real. Los ejemplos son inventados. Revisión r3, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de r2 sin una nueva revisión: el 11 de diciembre de 2026 se añadió una segunda versión del ejemplo resuelto con un supuesto cambiado. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida.</dd><dt>Revisión de IBR</dt><dd>r3, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>SW2</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 5 de diciembre de 2026), y cambiada de nuevo el 10 de diciembre de 2026 por un agente de IA después de una segunda verificación de IA de la primera versión: se corrigieron las oraciones sobre pegar y sobre la mezcla de caracteres de la FTC, y el consejo sobre los códigos impresos ahora cubre un juego perdido. Cada página externa mencionada abajo se abrió mediante una herramienta de consulta el 9 de diciembre de 2026, y la página del NIST y la página de conceptos básicos de la FTC se abrieron de nuevo el 10 de diciembre de 2026; la herramienta devuelve una copia almacenada con anterioridad, y la hora de cada copia se indica donde la herramienta la dio. El consejo sobre contraseñas y el inicio de sesión en dos pasos sigue las páginas de CISA, la FTC y el NIST tal como se citan. El consejo sobre dónde guardar los códigos de recuperación impresos, y sobre un juego perdido, es razonamiento propio de IBR, y ninguna de las páginas leídas lo da. No se repasó la configuración de ningún administrador de contraseñas ni cuenta: el agente no tiene ninguno. Ninguna persona ha revisado esta guía ni el cambio, ningún profesional de seguridad la ha leído, y nadie la ha seguido en una cuenta real. Los ejemplos son inventados. Revisión r3, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de r2 sin una nueva revisión: el 11 de diciembre de 2026 se añadió una segunda versión del ejemplo resuelto con un supuesto cambiado. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida.</dd><dt>Revisión de IBR</dt><dd>r3, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>SW2</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -416,12 +409,8 @@ Volver a mirar el: __________   Entonces: cuentas ____   con dos pasos activado 
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r3, preparada el 12 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

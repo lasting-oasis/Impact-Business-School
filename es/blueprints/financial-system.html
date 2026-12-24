@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -365,7 +358,7 @@ html.js .noscript-calc{display:none}
 <ul><li>Vuelva a revisar los precios cada vez que cambie un costo, y al menos en una fecha fija que usted elija; la hoja de precios lleva la fecha.</li><li>Vuelva a revisar las comisiones de cualquier procesador de tarjetas en su propia página publicada; cambian.</li><li>Una vez por trimestre, compare los márgenes cotizados con lo que los libros muestran que los trabajos realmente ganaron. Una diferencia persistente significa que falta un costo en la hoja de precios.</li><li>Guarde una nota breve de cada cambio en una plantilla y la fecha, para poder comparar los registros hechos antes y después.</li></ul>
 <h2 id="professional-and-automation-pathways-optional">Vías profesionales y de automatización (opcional)</h2>
 <p>Usted puede construir y operar todo lo anterior por su cuenta. Si prefiere que alguien haga parte de ello:</p>
-<ul><li><strong>La configuración profesional</strong> de sistemas de cotización, facturación o contabilidad básica es un trabajo de servicio, que ofrece, entre otros, Impact Business Solutions. IBR no la vende ni la gestiona, y nada de este Plano depende de ella.</li><li><strong>La automatización</strong> de partes rutinarias, como los recordatorios, la ofrece, entre otros, Impact Business Network, cuyos servicios de automatización están en desarrollo. Lea <a href="../academy/guides/decide-what-to-automate-first.html">Decida primero qué automatizar</a> antes de automatizar cualquier paso: mover dinero nunca es una primera automatización.</li><li>Un <strong>contador</strong> es el único costo externo que vale la pena planear: para confirmar las categorías y la parte de impuestos.</li></ul>
+<ul><li><strong>La configuración profesional</strong> de sistemas de cotización, facturación o contabilidad básica es un trabajo de servicio. IBR no la vende ni la gestiona, y nada de este Plano depende de ella.</li><li><strong>La automatización</strong> de partes rutinarias, como los recordatorios, requiere una regla clara para decidir cuándo debe intervenir una persona. Lea <a href="../academy/guides/decide-what-to-automate-first.html">Decida primero qué automatizar</a> antes de automatizar cualquier paso: mover dinero nunca es una primera automatización.</li><li>Un <strong>contador</strong> es el único costo externo que vale la pena planear: para confirmar las categorías y la parte de impuestos.</li></ul>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
 <nav class="panel" aria-labelledby="toc-h"><h2 id="toc-h">En esta página</h2><ol><li><a href="#the-problem-it-addresses">El problema que aborda</a></li><li><a href="#the-principles-behind-the-solution">Los principios detrás de la solución</a></li><li><a href="#required-information-and-prerequisites">Información requerida y requisitos previos</a></li><li><a href="#system-architecture">Arquitectura del sistema</a></li><li><a href="#components-and-relationships">Componentes y relaciones</a></li><li><a href="#implementation">Implementación</a></li><li><a href="#manual-alternatives">Alternativas manuales</a></li><li><a href="#validation-procedure">Procedimiento de validación</a></li><li><a href="#failure-modes-and-limitations">Modos de falla y limitaciones</a></li><li><a href="#maintenance-and-improvement">Mantenimiento y mejora</a></li><li><a href="#professional-and-automation-pathways-optional">Vías profesionales y de automatización (opcional)</a></li></ol></nav>
@@ -374,7 +367,7 @@ html.js .noscript-calc{display:none}
 <section class="panel"><h2>Las ideas detrás</h2><ul><li><a href="../academy/lessons/value.html">Productos, servicios y valor</a></li><li><a href="../academy/lessons/selling-and-delivering.html">Vender y entregar son trabajos distintos</a></li><li><a href="../academy/lessons/money-in-a-business.html">Ingresos, costos, ganancia y efectivo</a></li><li><a href="../academy/lessons/informal-and-formal.html">Informal y formal: cuándo una actividad se convierte en un negocio</a></li><li><a href="../academy/lessons/processes-and-systems.html">Procesos y sistemas</a></li><li><a href="../academy/lessons/objectives-strategies-decisions.html">Objetivos, estrategias y decisiones</a></li><li><a href="../academy/lessons/measure-improve-automate.html">Medir, mejorar y dónde encaja la tecnología</a></li><li><a href="../academy/lessons/what-ai-tools-are.html">Qué son las herramientas de IA y qué no son</a></li></ul></section>
 <section class="panel" aria-labelledby="rq-h"><h2 id="rq-h">Preguntas de investigación abiertas</h2><p><small>Pregunta candidata: aún no hay resultados.</small></p><ul><li><a href="../research/index.html#q1"><span class="ref">Q1</span> ¿Cuánto tiempo le toma a una persona dueña que lo hace por primera vez fijar correctamente el precio de un trabajo con el método de "Price a job so it pays you", y qué paso causa más errores?</a></li><li><a href="../research/index.html#q2"><span class="ref">Q2</span> ¿Las exclusiones por escrito en una cotización reducen las disputas sobre el alcance? ¿Qué contaría como evidencia?</a></li></ul></section>
 <section class="panel same" aria-label="La misma idea en otros lugares"><h2>La misma idea en otros lugares</h2><p><small>Otros lugares que enseñan, aplican o investigan una idea con la que también trabaja esta página. Cada entrada nombra las ideas que comparte con esta página.</small></p><h3>Guías</h3><ul><li><a href="../academy/guides/follow-up-quotes.html">Dé seguimiento a las cotizaciones abiertas</a> <small>Shares: Cotización escrita</small></li><li><a href="../academy/guides/customer-contact-list.html">Una lista de contactos sencilla de todos sus clientes</a> <small>Shares: Registro</small></li></ul><h3>Planos</h3><ul><li><a href="../blueprints/customer-management.html">Un sistema de administración de clientes para un negocio pequeño</a> <small>Shares: Cotización escrita, Registro</small></li><li><a href="../blueprints/appointments-and-communication.html">Un sistema de citas y comunicación para un negocio pequeño</a> <small>Shares: Registro</small></li></ul><h3>Biblioteca de recursos</h3><ul><li><a href="../library/index.html#open-quotes">Cotizaciones abiertas y fechas de seguimiento</a> <small>Shares: Cotización escrita</small></li><li><a href="../library/index.html#contact-list">Lista de contactos de clientes y lista Do not contact</a> <small>Shares: Registro</small></li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Plano en borrador. Un recorrido sintético en la fuente pasó con registros inventados únicamente; IBR no lo ha vuelto a ejecutar. No se ha ejecutado con los libros propios de Impact, ninguna persona lo ha recorrido con un estado de cuenta real y ningún contador lo ha revisado. El 6 de diciembre de 2026 (r3) la lista de recursos incorporó la regla del dinero (el requisito previo sobre pagarse a uno mismo) y la comparación de procesadores de tarjetas (la etapa de pagos con tarjeta), que la Biblioteca ya marcaba como partes de este Plano; fue una edición de IA, no una revisión. El 7 de diciembre de 2026 (r4) los dos lugares que llamaban a los gastos generales de MM1 "cuentas fijas" o "cuentas fijas mensuales" ahora dicen "cuentas de gastos generales", la redacción de la revisión r5 de la guía; fue una edición de IA, no una revisión. El 10 de diciembre de 2026 (r5) el Plano se vinculó con los conceptos de las lecciones que aplica; no cambió ningún texto del Plano; fue una edición de IA, no una revisión.</dd><dt>Revisión de IBR</dt><dd>r5, 10 December 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Plano en borrador. Un recorrido sintético en la fuente pasó con registros inventados únicamente; IBR no lo ha vuelto a ejecutar. No se ha ejecutado con los libros propios de Impact, ninguna persona lo ha recorrido con un estado de cuenta real y ningún contador lo ha revisado. El 6 de diciembre de 2026 (r3) la lista de recursos incorporó la regla del dinero (el requisito previo sobre pagarse a uno mismo) y la comparación de procesadores de tarjetas (la etapa de pagos con tarjeta), que la Biblioteca ya marcaba como partes de este Plano; fue una edición de IA, no una revisión. El 7 de diciembre de 2026 (r4) los dos lugares que llamaban a los gastos generales de MM1 "cuentas fijas" o "cuentas fijas mensuales" ahora dicen "cuentas de gastos generales", la redacción de la revisión r5 de la guía; fue una edición de IA, no una revisión. El 10 de diciembre de 2026 (r5) el Plano se vinculó con los conceptos de las lecciones que aplica; no cambió ningún texto del Plano; fue una edición de IA, no una revisión.</dd><dt>Revisión de IBR</dt><dd>r5, 10 December 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -382,12 +375,8 @@ html.js .noscript-calc{display:none}
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r5, preparada el 10 December 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

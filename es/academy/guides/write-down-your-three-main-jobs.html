@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -523,7 +516,7 @@ Líneas agregadas o cambiadas:</code></pre>
 <h2 id="sources-and-references">Fuentes y referencias</h2>
 <ul><li><a href="https://www.osha.gov/hazcom" rel="noopener" class="out">OSHA: Hazard communication</a> (abierta con una herramienta de consulta el 7 de diciembre de 2026, que devolvió una copia guardada el 6 de diciembre: los empleadores con sustancias químicas peligrosas en sus lugares de trabajo deben tener etiquetas y hojas de datos de seguridad para los trabajadores expuestos y capacitarlos; el texto leído no fija un número mínimo de trabajadores y no dice quién cuenta como empleado)</li><li><a href="https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf" rel="noopener" class="out">NIOSH and OSHA: Protecting workers who use cleaning chemicals</a> (abierta el 7 de diciembre de 2026, copia guardada el 3 de diciembre; la frase sobre capacitación se verificó de nuevo el 9 de diciembre de 2026, cuando la herramienta de consulta devolvió una copia obtenida el 7 de diciembre: una hoja informativa de 2012 escrita para empleadores, orientativa y no una norma; dice "This training must be provided BEFORE the worker begins using the cleaner" y advierte sobre mezclar productos de cloro y de amoníaco)</li><li><a href="https://nationalaglawcenter.org/state-compilations/cottage-food-laws/" rel="noopener" class="out">National Agricultural Law Center: cottage food laws</a> (abierta el 7 de diciembre de 2026, sin fecha de copia dada por la herramienta de consulta: cada estado fija sus propias reglas sobre la comida elaborada para la venta, difieren mucho y cambian, y el FDA Food Code no obliga a los estados; el artículo no tiene fecha en la página y se refiere a la sesión legislativa de 2025; es contexto, no una declaración de la regla de ningún estado)</li><li><a href="../../academy/lessons/processes-and-systems.html">Procesos y sistemas</a>, <a href="../../academy/lessons/functions.html">Las funciones de un negocio</a> y <a href="../../academy/lessons/selling-and-delivering.html">Vender y entregar son trabajos distintos</a></li><li>Se buscó la página de un estudio sobre listas de verificación en medicina, pero su texto no se pudo abrir el 7 de diciembre de 2026, así que ninguna afirmación de esta guía se apoya en ella. No se leyó ninguna regla estatal ni local, etiqueta de producto ni hoja de datos de seguridad.</li></ul>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Si prefiere que alguien observe sus trabajos y escriba los procedimientos con usted, con fotos, es un trabajo profesional, que ofrece, entre otros, Impact Business Solutions. Nada en esta guía depende de ello: un cuaderno, una persona para la práctica de prueba y una hora por cada trabajo son todo el método.</p>
+<p>Si prefiere que alguien observe sus trabajos y escriba los procedimientos con usted, con fotos, es un trabajo profesional. Nada en esta guía depende de ello: un cuaderno, una persona para la práctica de prueba y una hora por cada trabajo son todo el método.</p>
 <nav class="pager" aria-labelledby="pp-grow-past-yourself"><p class="pathpos" id="pp-grow-past-yourself">Paso 1 de 6 en <a href="../../academy/paths/grow-past-yourself.html">Crezca más allá de usted mismo</a></p><a rel="next" href="../../academy/guides/customer-contact-list.html">Una lista de contactos sencilla de todos sus clientes →</a></nav>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -536,7 +529,7 @@ Líneas agregadas o cambiadas:</code></pre>
 
 
 <section class="panel"><h2>En estas rutas</h2><ul><li><a href="../../academy/paths/grow-past-yourself.html">Crezca más allá de usted mismo</a> (paso 1 de 6)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Escrita con IA (por un agente de IA) el 7 de diciembre de 2026 como revisión del tutorial original de la Academia, cuyas propias revisiones simuladas por IA del 4 de diciembre no son una revisión humana. Revisada el mismo día (r2) tras una revisión independiente de IA, que no es una revisión humana ni profesional: la práctica de prueba mantiene a las personas sin capacitación lejos de los productos peligrosos y evita que la comida de la práctica se venda, las líneas de comida salen de las reglas que le aplican a usted y no solo de un permiso, y el ejemplo se vuelve a probar con alguien nuevo. Revisada de nuevo el 9 de diciembre de 2026 (r3) por un agente de IA tras otra nueva revisión independiente de IA (no humana), para corregir la redacción: la frase de la hoja de seguridad sobre capacitación, el ejemplo de la práctica de prueba, las líneas de Fecha y Forma de la página de Rosa, el registro de prueba más completo, un error común reformulado y las fechas de copia de las fuentes. Revisada el 9 de diciembre de 2026 (r4) por un agente de IA tras otra revisión independiente de IA (no humana): la regla de la práctica de prueba ahora habla de productos peligrosos, el ejemplo dice que la hermana de Rosa lee la etiqueta de cada otro producto antes de usarlo y que la amiga de la tercera práctica lee en voz alta los pasos del horno mientras Rosa los hace, y se hicieron coincidir las fechas de copia de la línea de fuente de OSHA; ninguna persona revisó esta revisión. Ninguna persona ha revisado esta guía, y ningún profesional de la limpieza, panadero, profesional de la seguridad ni abogado ha leído sus notas sobre seguridad y reglas de comida. Tres páginas externas se abrieron con una herramienta de consulta el 7 de diciembre de 2026, que devolvió copias guardadas de las dos páginas de OSHA (guardadas el 6 y el 3 de diciembre) y ninguna fecha de copia para la página del National Agricultural Law Center; no se leyó ninguna etiqueta de producto, hoja de datos de seguridad, regla estatal ni regla local. El marco de cinco partes viene de la lección BB8. La elección de los trabajos, los conteos de las prácticas de prueba y la regla para elegir entre una lista de verificación y un procedimiento son propios de IBR y no se han probado: nadie ha escrito y probado tres procedimientos de esta manera y ha informado de los resultados. Revisión r5, 18 de diciembre de 2026, por un agente de IA: ahora se dice que el puesto inventado de Kofi vende pan, como lo tiene el modelo de su historia (solo hogazas); no se cambió nada más. Ninguna persona ha revisado este cambio.</dd><dt>Revisión de IBR</dt><dd>r5, 18 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>OP1</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Escrita con IA (por un agente de IA) el 7 de diciembre de 2026 como revisión del tutorial original de la Academia, cuyas propias revisiones simuladas por IA del 4 de diciembre no son una revisión humana. Revisada el mismo día (r2) tras una revisión independiente de IA, que no es una revisión humana ni profesional: la práctica de prueba mantiene a las personas sin capacitación lejos de los productos peligrosos y evita que la comida de la práctica se venda, las líneas de comida salen de las reglas que le aplican a usted y no solo de un permiso, y el ejemplo se vuelve a probar con alguien nuevo. Revisada de nuevo el 9 de diciembre de 2026 (r3) por un agente de IA tras otra nueva revisión independiente de IA (no humana), para corregir la redacción: la frase de la hoja de seguridad sobre capacitación, el ejemplo de la práctica de prueba, las líneas de Fecha y Forma de la página de Rosa, el registro de prueba más completo, un error común reformulado y las fechas de copia de las fuentes. Revisada el 9 de diciembre de 2026 (r4) por un agente de IA tras otra revisión independiente de IA (no humana): la regla de la práctica de prueba ahora habla de productos peligrosos, el ejemplo dice que la hermana de Rosa lee la etiqueta de cada otro producto antes de usarlo y que la amiga de la tercera práctica lee en voz alta los pasos del horno mientras Rosa los hace, y se hicieron coincidir las fechas de copia de la línea de fuente de OSHA; ninguna persona revisó esta revisión. Ninguna persona ha revisado esta guía, y ningún profesional de la limpieza, panadero, profesional de la seguridad ni abogado ha leído sus notas sobre seguridad y reglas de comida. Tres páginas externas se abrieron con una herramienta de consulta el 7 de diciembre de 2026, que devolvió copias guardadas de las dos páginas de OSHA (guardadas el 6 y el 3 de diciembre) y ninguna fecha de copia para la página del National Agricultural Law Center; no se leyó ninguna etiqueta de producto, hoja de datos de seguridad, regla estatal ni regla local. El marco de cinco partes viene de la lección BB8. La elección de los trabajos, los conteos de las prácticas de prueba y la regla para elegir entre una lista de verificación y un procedimiento son propios de IBR y no se han probado: nadie ha escrito y probado tres procedimientos de esta manera y ha informado de los resultados. Revisión r5, 18 de diciembre de 2026, por un agente de IA: ahora se dice que el puesto inventado de Kofi vende pan, como lo tiene el modelo de su historia (solo hogazas); no se cambió nada más. Ninguna persona ha revisado este cambio.</dd><dt>Revisión de IBR</dt><dd>r5, 18 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>OP1</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -544,12 +537,8 @@ Líneas agregadas o cambiadas:</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r5, preparada el 18 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -408,7 +401,7 @@ Lo que puedo y no puedo concluir:</code></pre>
 <p>Todas se abrieron mediante una herramienta de obtención de páginas el 6 de diciembre de 2026, que puede devolver una copia guardada y resumir la página; donde importe la redacción exacta, lea usted mismo la página.</p>
 <ul><li><a href="https://support.google.com/business/answer/3038177" rel="noopener" class="out">Google: Business Profile guidelines</a> (elegibilidad; nombre en la vida real; dirección; categorías; horario)</li><li><a href="https://support.google.com/business/answer/13763036" rel="noopener" class="out">Google: eligibility and ownership</a> (contacto en persona; negocios no elegibles; solo las personas dueñas o los representantes autorizados administran un perfil)</li><li><a href="https://support.google.com/business/answer/9157481" rel="noopener" class="out">Google: service-area and hybrid businesses</a> (ocultar la dirección; definir el área)</li><li><a href="https://support.google.com/business/answer/7107242" rel="noopener" class="out">Google: verify your business</a> (métodos; hasta cinco días hábiles; códigos)</li><li><a href="https://support.google.com/business/answer/3039617" rel="noopener" class="out">Google: edit your Business Profile</a> (nombre, horario, teléfono, área de servicio; los cambios se revisan)</li><li><a href="https://support.google.com/business/answer/7039811" rel="noopener" class="out">Google: about Business Profile</a> (gratis; aparece en Maps y Search)</li><li><a href="https://business.apple.com/" rel="noopener" class="out">Apple Business Connect</a> (la página de Apple para reclamar un lugar en Apple Maps; su texto de ayuda no se abrió como una página que indique elegibilidad o costo, así que aquí no se indica ninguno; un anuncio de Apple de enero de 2023 llamó gratuita a la herramienta, lo que IBR no volvió a comprobar en una página vigente)</li><li><a href="https://support.microsoft.com/en-us/bing/add-and-manage-your-business-listing" rel="noopener" class="out">Microsoft: add and manage your business listing</a> (Bing Places for Business reclama o actualiza una ficha; la página no dio nada sobre costo ni elegibilidad)</li></ul>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Si la verificación falla más de una vez o un duplicado no desaparece, eso puede requerir paciencia, y configurar y mantener varias fichas es un trabajo que hacen algunas firmas, ofrecido, entre otros, por Impact Business Solutions. Nada en esta guía depende de eso.</p>
+<p>Si la verificación falla más de una vez o un duplicado no desaparece, eso puede requerir paciencia, y configurar y mantener varias fichas es un trabajo que hacen algunas firmas. Nada en esta guía depende de eso.</p>
 <nav class="pager" aria-labelledby="pp-get-found-nearby"><p class="pathpos" id="pp-get-found-nearby">Paso 2 de 5 en <a href="../../academy/paths/get-found-nearby.html">Hágase encontrar cerca de usted</a></p><a rel="prev" href="../../academy/guides/one-page-brand-sheet.html">← Haga una hoja de marca de una página</a><a rel="next" href="../../academy/guides/ask-for-reviews.html">Pida reseñas y respóndalas →</a></nav>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -421,7 +414,7 @@ Lo que puedo y no puedo concluir:</code></pre>
 
 
 <section class="panel"><h2>En estas rutas</h2><ul><li><a href="../../academy/paths/get-found-nearby.html">Hágase encontrar cerca de usted</a> (paso 2 de 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Redactada. Revisión de IA independiente el 4 de diciembre de 2026 (elegibilidad, verificación, áreas de servicio). Las reglas de Google se releyeron en sus páginas de ayuda el 6 de diciembre de 2026 mediante una herramienta de obtención de páginas; la redacción de una página sobre los horarios debe leerla usted de nuevo. Los pasos no se recorrieron en un perfil o cuenta reales, y ninguna persona que haya reclamado un perfil ha leído esta guía. El 6 de diciembre de 2026 (r2) una oración sobre lo que puede ver un asistente de IA se limitó a un asistente independiente, en los términos de la lección BB11; una edición de IA, no una revisión. Revisión r3, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que había cambiado después de r2 sin una nueva revisión: el 11 de diciembre de 2026 se añadieron un punto titulado Cuando el método no encaja y una segunda versión del ejemplo resuelto con una suposición cambiada. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida. Revisión r4, 12 de diciembre de 2026, por un agente de IA tras una revisión de IA del texto añadido el 11 de diciembre de 2026 (una revisión de IA, no una revisión de una persona): el punto titulado Cuando el método no encaja dice que diez clientes nuevos no bastan para concluir nada. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r4 incluida.</dd><dt>Revisión de IBR</dt><dd>r4, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>FC1</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Redactada. Revisión de IA independiente el 4 de diciembre de 2026 (elegibilidad, verificación, áreas de servicio). Las reglas de Google se releyeron en sus páginas de ayuda el 6 de diciembre de 2026 mediante una herramienta de obtención de páginas; la redacción de una página sobre los horarios debe leerla usted de nuevo. Los pasos no se recorrieron en un perfil o cuenta reales, y ninguna persona que haya reclamado un perfil ha leído esta guía. El 6 de diciembre de 2026 (r2) una oración sobre lo que puede ver un asistente de IA se limitó a un asistente independiente, en los términos de la lección BB11; una edición de IA, no una revisión. Revisión r3, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que había cambiado después de r2 sin una nueva revisión: el 11 de diciembre de 2026 se añadieron un punto titulado Cuando el método no encaja y una segunda versión del ejemplo resuelto con una suposición cambiada. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida. Revisión r4, 12 de diciembre de 2026, por un agente de IA tras una revisión de IA del texto añadido el 11 de diciembre de 2026 (una revisión de IA, no una revisión de una persona): el punto titulado Cuando el método no encaja dice que diez clientes nuevos no bastan para concluir nada. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r4 incluida.</dd><dt>Revisión de IBR</dt><dd>r4, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>FC1</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -429,12 +422,8 @@ Lo que puedo y no puedo concluir:</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r4, preparada el 12 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

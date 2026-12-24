@@ -33,6 +33,17 @@ def verify(folder):
             page=Page()
             html=(folder/name).read_text()
             page.feed(html)
+            body, opening, rest = html.partition('<footer')
+            footer, closing, tail = rest.partition('</footer>')
+            if not opening or not closing:
+                raise ValueError(f'Missing footer in {name}')
+            edition = 'es/' if name.startswith('es/') else ''
+            for repo, brand in [('New-IBS', 'Solutions'), ('New-IBN', 'Network')]:
+                url = f'https://lasting-oasis.github.io/{repo}/{edition}'
+                if f'href="{url}"' not in footer:
+                    raise ValueError(f'Check footer link to {repo} in {name}')
+                if repo in body + tail or 'Impact Business ' + brand in body + tail:
+                    raise ValueError(f'Unexpected reference to {repo} outside footer in {name}')
             pages[name]=page
     targets = {name: page.ids for name, page in pages.items()}
     for name in ('assets/illustrations.svg', 'assets/icons.svg'):
@@ -81,7 +92,7 @@ def verify(folder):
         if not row['related'] or any(i < 0 or i >= len(resources) for i in row['related']):
             raise ValueError(f"Check links for {row['path']}")
         link('index.html', 'a', 'href', row['path'] + '#practice')
-        records.append([0, 'Lesson', row['title'], row['summary'], row['path'], row['code']])
+        records.append(['Lesson', row['title'], row['summary'], row['path'], row['code']])
     tasks = curriculum['tasks']
     if len(tasks) != 6 or not all(tasks) or set().union(*tasks) != set(range(counts[0])):
         raise ValueError('Expected six capstone tasks covering the foundation lessons')
@@ -95,17 +106,16 @@ def verify(folder):
                                           for i in route['guides']):
             raise ValueError(f"Check guides for {route['title']}")
     for kind in ('Guide', 'Resource'):
-        if sum(row[:2] == [0, kind] for row in records) != 48:
+        if sum(row[0] == kind for row in records) != 48:
             raise ValueError(f'Check the {kind} total on the landing page')
     seen = set()
-    for site, kind, title, summary, ref, terms in records:
-        if (site, ref) in seen or not title or site not in (0, 1, 2):
+    for kind, title, summary, ref, terms in records:
+        if ref in seen or not title:
             raise ValueError(f'Invalid search entry: {title} -> {ref}')
         if not re.fullmatch(r'[a-zA-Z0-9_./#-]+', ref) or ref.startswith('/') or '..' in ref:
             raise ValueError(f'Invalid search path: {ref}')
-        seen.add((site, ref))
-        if site == 0:
-            link('index.html', 'a', 'href', ref)
+        seen.add(ref)
+        link('index.html', 'a', 'href', ref)
     for name in actual:
         if name.endswith('.css'):
             css=(folder/name).read_text()

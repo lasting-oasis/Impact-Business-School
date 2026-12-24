@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -410,7 +403,7 @@ lower case, or "check by hand")</code></pre>
 <ul><li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep" rel="noopener" class="out">IRS: what kind of records should I keep</a> (United States, federal; opened on 10 December 2026 through a fetch tool that returns stored copies, retrieved on 9 December; the page says it was last reviewed or updated on 3 August 2026; it says to keep the documents that support the entries in your books and on your tax return, and lists invoices and receipts among them; it does not mention quotes)</li></ul>
 <p>The order of the steps and the wording of the template are IBR’s untested recommendation, not a sourced rule.</p>
 <h2 id="if-you-want-help">If you want help</h2>
-<p>For large jobs, jobs that run over several days, or anything with a deposit, have an attorney read your quote and terms once. If you would rather have quote and estimate templates made for your business, that is professional work, offered among others by Impact Business Solutions. Nothing in this guide depends on it; the template above is complete without it.</p>
+<p>For large jobs, jobs that run over several days, or anything with a deposit, have an attorney read your quote and terms once. If you would rather have quote and estimate templates made for your business, that is professional work. Nothing in this guide depends on it; the template above is complete without it.</p>
 <nav class="pager" aria-labelledby="pp-get-paid-on-time"><p class="pathpos" id="pp-get-paid-on-time">Step 2 of 5 in <a href="../../academy/paths/get-paid-on-time.html">Get paid on time</a></p><a rel="prev" href="../../academy/guides/price-a-job.html">← Price a job so it pays you</a><a rel="next" href="../../academy/guides/invoices-that-get-paid.html">Invoices that get paid, and reminders that stop on time →</a></nav>
     </article>
     <aside class="side" aria-label="About this page">
@@ -424,7 +417,7 @@ lower case, or "check by hand")</code></pre>
 <section class="panel" aria-labelledby="rq-h"><h2 id="rq-h">Open research questions</h2><p><small>Candidate question: no results yet.</small></p><ul><li><a href="../../research/index.html#q2"><span class="ref">Q2</span> Do written exclusions on a quote reduce disputes about scope? What would count as evidence?</a></li></ul></section>
 <section class="panel same" aria-label="The same idea elsewhere"><h2>The same idea elsewhere</h2><p><small>Other places that teach, apply or investigate an idea this page also works with. Each entry names the ideas it shares with this page.</small></p><h3>Library</h3><ul><li><a href="../../library/index.html#open-quotes">Open quotes and follow-up dates</a> <small>Shares: Written quote</small></li></ul></section>
 <section class="panel"><h2>In these paths</h2><ul><li><a href="../../academy/paths/get-paid-on-time.html">Get paid on time</a> (step 2 of 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>The Impact Business Network Academy’s draft material, as published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Drafted 4 December 2026 from an original guide and revised on 6 December 2026 (r2) after an AI review, which separated a fixed quote from an estimate. Revision r3, written on 10 December 2026 by an AI agent, gives the quote a number that is also the first column of the one open-quotes sheet in the follow-up guide, removes the short open-quotes list from the template, says where the guide applies and separates federal, state and local points, and re-reads its one outside page, which was opened on 10 December 2026 through a fetch tool that returns stored copies (retrieved on 9 December). That page lists invoices and receipts and does not mention quotes, and the guide now says so. The template was not used with a real customer. No person has reviewed this guide, r3 included: no attorney, accountant, business owner, teacher or reader has read it, and no attorney has read the deposit, cancellation and repeat-service wording. An AI agent’s own checks and an AI review are not a review by a person. It needs an attorney’s reading of those lines before it can be proposed for publication. Revision r4, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r3 without a new revision: on 11 December 2026, a point headed When the method does not fit and a second version of the worked example with one assumption changed were added. Nothing else was changed in this revision. No person has reviewed this guide, r4 included. Revision r5, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the point headed When the method does not fit no longer says which paper holds the price; it sends that question to an attorney, and the variation says what Rosa has promised. Nothing else was changed in this revision. No person has reviewed this guide, r5 included. Owed to a person: an attorney’s reading of the purchase-order sentence.</dd><dt>IBR revision</dt><dd>r5, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>OP2</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>Academy draft material published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Drafted 4 December 2026 from an original guide and revised on 6 December 2026 (r2) after an AI review, which separated a fixed quote from an estimate. Revision r3, written on 10 December 2026 by an AI agent, gives the quote a number that is also the first column of the one open-quotes sheet in the follow-up guide, removes the short open-quotes list from the template, says where the guide applies and separates federal, state and local points, and re-reads its one outside page, which was opened on 10 December 2026 through a fetch tool that returns stored copies (retrieved on 9 December). That page lists invoices and receipts and does not mention quotes, and the guide now says so. The template was not used with a real customer. No person has reviewed this guide, r3 included: no attorney, accountant, business owner, teacher or reader has read it, and no attorney has read the deposit, cancellation and repeat-service wording. An AI agent’s own checks and an AI review are not a review by a person. It needs an attorney’s reading of those lines before it can be proposed for publication. Revision r4, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r3 without a new revision: on 11 December 2026, a point headed When the method does not fit and a second version of the worked example with one assumption changed were added. Nothing else was changed in this revision. No person has reviewed this guide, r4 included. Revision r5, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the point headed When the method does not fit no longer says which paper holds the price; it sends that question to an attorney, and the variation says what Rosa has promised. Nothing else was changed in this revision. No person has reviewed this guide, r5 included. Owed to a person: an attorney’s reading of the purchase-order sentence.</dd><dt>IBR revision</dt><dd>r5, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>OP2</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -432,12 +425,8 @@ lower case, or "check by hand")</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">The Impact family</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Paid services for small businesses. Compare scope and starter prices.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Free business listings and local referrals. Managed workflows are optional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lessons, tools and open questions. No purchase or membership required.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
+    <p class="rev">Source for the adapted material · Impact Business Network Academy, 5 December 2026.</p>
     <p class="contact" id="contact">Contact: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r5, prepared 12 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>

@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -448,7 +441,7 @@ Notas sobre partidas excepcionales de este mes:</code></pre>
 <ul><li><a href="https://www.sba.gov/business-guide/manage-your-business/manage-your-finances" rel="noopener" class="out">SBA: Manage your finances</a> (Estados Unidos, federal; leída el 7 de diciembre de 2026, página modificada el 27 de octubre de 2026: mire con atención el dinero que entra y el dinero que sale; el método de acumulación registra una venta cuando se completa, el método de efectivo cuando se recibe el pago)</li><li><a href="https://www.irs.gov/publications/p538" rel="noopener" class="out">IRS: Publication 538, Accounting periods and methods</a> (Estados Unidos, federal; leída el 7 de diciembre de 2026, revisión de enero de 2022: el método de efectivo generalmente declara el ingreso cuando se recibe y deduce los gastos cuando se pagan, el método de acumulación cuando se ganan y se incurren; si es necesario un inventario para contabilizar los ingresos, las compras y las ventas deben usar un método de acumulación, aunque un contribuyente de pequeño negocio puede elegir no llevar un inventario; se usa aquí como ideas didácticas, no para decir qué método debe usar su declaración)</li><li><a href="https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm" rel="noopener" class="out">NIST/SEMATECH e-Handbook of Statistical Methods: What are control charts?</a> (leída el 7 de diciembre de 2026: un gráfico de control tiene una línea central y límites de control superior e inferior; un punto fuera de los límites es una razón para buscar una causa asignable; se usa aquí solamente para la idea de variación ordinaria frente a una causa que se puede encontrar, no para ningún método de gráficos)</li><li><a href="https://www.bls.gov/cps/seasfaq.htm" rel="noopener" class="out">U.S. Bureau of Labor Statistics: What is seasonal adjustment?</a> (leída el 7 de diciembre de 2026, última modificación de la página el 16 de octubre de 2001: las cifras laborales se mueven con acontecimientos estacionales, entre ellos cambios en el clima, las cosechas, los días festivos principales y los calendarios escolares, que siguen un patrón más o menos regular cada año. La página no trata de comparar un mes con el mismo mes de un año antes; eso es una sugerencia de IBR para un negocio sin cifras desestacionalizadas)</li></ul>
 <p>Los cinco números, la regla del rango habitual con sus probabilidades y la verificación de tres líneas son propios de IBR y no se han probado en un negocio real; las probabilidades son aritmética de IBR para meses independientes, no una medición. Esta guía no usa cifras de terceros.</p>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Un contador o contadora, o un tenedor de libros, para sus cuentas reales, para los impuestos y para lo que puede reservar. Llenar la página automáticamente a partir de sus registros es un servicio que ofrece, entre otros, Impact Business Solutions. La página está completa sin ello, y nada de esta guía depende de ello.</p>
+<p>Un contador o contadora, o un tenedor de libros, para sus cuentas reales, para los impuestos y para lo que puede reservar. Llenar la página automáticamente a partir de sus registros es un servicio. La página está completa sin ello, y nada de esta guía depende de ello.</p>
 <nav class="pager" aria-labelledby="pp-grow-past-yourself"><p class="pathpos" id="pp-grow-past-yourself">Paso 5 de 6 en <a href="../../academy/paths/grow-past-yourself.html">Crezca más allá de usted mismo</a></p><a rel="prev" href="../../academy/guides/email-past-customers.html">← Envíe un correo a clientes anteriores una vez al mes</a><a rel="next" href="../../academy/guides/hire-your-first-helper.html">Contrate a su primer ayudante →</a></nav>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -461,7 +454,7 @@ Notas sobre partidas excepcionales de este mes:</code></pre>
 
 
 <section class="panel"><h2>En estas rutas</h2><ul><li><a href="../../academy/paths/grow-past-yourself.html">Crezca más allá de usted mismo</a> (paso 5 de 6)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Redactada. Reescrita para IBR el 7 de diciembre de 2026 por un agente de IA a partir de una página de efectivo anterior de diez líneas: los números, el puente entre la ganancia y el banco, la lectura de un cambio, la regla del rango habitual y la verificación de tres líneas son nuevos. Revisada el mismo día (r2) por un agente de IA después de una revisión de IA independiente, que no es una revisión humana ni profesional: el puente usa el cambio durante el mes en lo que se debe, en los ingredientes en el estante y en las ventas con tarjeta que aún no se han depositado, en ambas direcciones, con una línea para el impuesto sobre las ventas; la regla del rango habitual dice lo que no muestra un mes fuera del rango, con su probabilidad de una señal falsa calculada para meses independientes y comprobada con una simulación; abril y mayo de Rosa usan el precio de la limpieza de mudanza fijado en la lección sobre objetivos, estrategias y decisiones, y se recalculó toda cifra que depende de él. La aritmética de ambos ejemplos resueltos proviene del registro compartido de escenarios inventados y se recalculó con un script el 7 de diciembre de 2026. Las cuatro páginas externas se abrieron de nuevo mediante una herramienta de búsqueda el 7 de diciembre de 2026, algunas como copias almacenadas (véase Fuentes). La regla del rango habitual y la verificación de tres líneas son propias de IBR y no se han probado. Ningún contador o contadora, tenedor de libros, estadístico ni dueño o dueña de un negocio pequeño ha revisado la página ni la ha llenado. No es asesoría contable ni tributaria. Revisión r3, 9 de diciembre de 2026: un agente de IA, después de una nueva comprobación de IA independiente (no una revisión humana), indicó los trabajos de abril como reservados después del aumento, ya que la lección sobre objetivos, estrategias y decisiones dice que el nuevo precio se aplica a las reservas hechas después del 1 de abril. Revisión r4, 9 de diciembre de 2026: un agente de IA corrigió este estado para que diga quién hizo el cambio de r3; el texto y las cifras de la guía no cambiaron, y ninguna persona revisó esta revisión.</dd><dt>Revisión de IBR</dt><dd>r4, 9 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>GR5</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Redactada. Reescrita para IBR el 7 de diciembre de 2026 por un agente de IA a partir de una página de efectivo anterior de diez líneas: los números, el puente entre la ganancia y el banco, la lectura de un cambio, la regla del rango habitual y la verificación de tres líneas son nuevos. Revisada el mismo día (r2) por un agente de IA después de una revisión de IA independiente, que no es una revisión humana ni profesional: el puente usa el cambio durante el mes en lo que se debe, en los ingredientes en el estante y en las ventas con tarjeta que aún no se han depositado, en ambas direcciones, con una línea para el impuesto sobre las ventas; la regla del rango habitual dice lo que no muestra un mes fuera del rango, con su probabilidad de una señal falsa calculada para meses independientes y comprobada con una simulación; abril y mayo de Rosa usan el precio de la limpieza de mudanza fijado en la lección sobre objetivos, estrategias y decisiones, y se recalculó toda cifra que depende de él. La aritmética de ambos ejemplos resueltos proviene del registro compartido de escenarios inventados y se recalculó con un script el 7 de diciembre de 2026. Las cuatro páginas externas se abrieron de nuevo mediante una herramienta de búsqueda el 7 de diciembre de 2026, algunas como copias almacenadas (véase Fuentes). La regla del rango habitual y la verificación de tres líneas son propias de IBR y no se han probado. Ningún contador o contadora, tenedor de libros, estadístico ni dueño o dueña de un negocio pequeño ha revisado la página ni la ha llenado. No es asesoría contable ni tributaria. Revisión r3, 9 de diciembre de 2026: un agente de IA, después de una nueva comprobación de IA independiente (no una revisión humana), indicó los trabajos de abril como reservados después del aumento, ya que la lección sobre objetivos, estrategias y decisiones dice que el nuevo precio se aplica a las reservas hechas después del 1 de abril. Revisión r4, 9 de diciembre de 2026: un agente de IA corrigió este estado para que diga quién hizo el cambio de r3; el texto y las cifras de la guía no cambiaron, y ninguna persona revisó esta revisión.</dd><dt>Revisión de IBR</dt><dd>r4, 9 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>GR5</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -469,12 +462,8 @@ Notas sobre partidas excepcionales de este mes:</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r4, prepared 9 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>

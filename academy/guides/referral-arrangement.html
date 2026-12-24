@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -399,7 +392,7 @@ Month | Customers I mentioned them to | Customers who called them | Customers wh
 <ul><li><a href="https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors" rel="noopener" class="out">FTC: dealings with competitors</a> (price fixing, bid rigging and market division are the most blatant agreements not to compete; other dealings need a look at purpose and effect; the page does not name customer or territory allocation, group boycotts or exclusive dealing; copy stored 01:10 UTC)</li><li><a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" rel="noopener" class="out">FTC: Endorsement Guides, what people are asking</a> (a payment, gift or discount to an endorser is a connection that may need disclosure, clearly and conspicuously and near the claim, in plain words; relationships of friendship, family or employment can require disclosure; published 7 September 2017, last modified 15 July 2025; first read on 9 December 2026 as the first 100,000 characters, then on 10 December 2026 whole, 111,402 characters in two parts; copy stored 10 December 2026, 01:18 UTC)</li><li><a href="https://www.law.cornell.edu/cfr/text/16/255.5" rel="noopener" class="out">16 CFR 255.5, Legal Information Institute</a> (a connection the audience would not reasonably expect is disclosed clearly and conspicuously; material connections can include a business, family or personal relationship; read 10 December 2026; copy stored 8 December 2026, 19:40 UTC; the page shows no date)</li><li><a href="https://www.ftc.gov/tips-advice/competition-guidance/guide-antitrust-laws/dealings-supply-chain/exclusive-dealing-or" rel="noopener" class="out">FTC: exclusive dealing or requirements contracts</a> (such contracts between manufacturers and retailers are common and generally lawful, judged under a rule of reason; the page speaks of manufacturers and retailers; published 11 June 2013, last modified 12 March 2025; read 10 December 2026; copy stored 9 December 2026, 21:37 UTC)</li><li><a href="https://www.consumerfinance.gov/rules-policy/regulations/1024/14/" rel="noopener" class="out">12 CFR 1024.14, Regulation X, Consumer Financial Protection Bureau</a> (the bar on fees, kickbacks and other things of value for referrals of settlement service business, and that the agreement may be established by a practice, pattern or course of conduct; read 10 December 2026; copy stored 9 December 2026, 17:23 UTC; the page says it is the current version and gives no date)</li><li><a href="https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business" rel="noopener" class="out">FTC: protecting personal information, a guide for business</a> (sensitive personally identifying information you have no legitimate business need for should not be kept; October 2016, last modified 2 April 2024; copy stored 11:09 UTC)</li><li>The lessons <a href="../../academy/lessons/customers-and-markets.html">Customers, markets and demand</a>, <a href="../../academy/lessons/working-with-other-people.html">Working with other people</a>, <a href="../../academy/lessons/informal-and-formal.html">Informal and formal: when activity becomes a business</a>, <a href="../../academy/lessons/functions.html">The functions of a business, and how they depend on each other</a> and <a href="../../academy/lessons/measure-improve-automate.html">Measuring, improving, and where technology fits</a></li></ul>
 <p>The note’s wording, the advice not to write the listed terms, the expectation written first and the monthly count are IBR’s own reasoning. IBR did not open any state’s competition or non-compete law, any licensing board’s page on paid referrals, any tax authority’s page on referral payments, any federal rule on referral payments other than 12 CFR 1024.14, or the parts of 16 CFR Part 255 other than 255.5.</p>
 <h2 id="if-you-want-help">If you want help</h2>
-<p>Before you agree to pay or accept anything for a referral, or to any term about exclusivity, areas or prices, ask your licensing board or an attorney. If you would rather someone find a neighboring business for you, that is a separate service, and IBR offers none; work of that kind is offered among others by Impact Business Solutions. Nothing in this guide depends on it, and the one-page note is yours to write without it.</p>
+<p>Before you agree to pay or accept anything for a referral, or to any term about exclusivity, areas or prices, ask your licensing board or an attorney. If you would rather someone find a neighboring business for you, that is a separate service, and IBR offers none; work of that kind can be done by a professional. Nothing in this guide depends on it, and the one-page note is yours to write without it.</p>
 
     </article>
     <aside class="side" aria-label="About this page">
@@ -412,7 +405,7 @@ Month | Customers I mentioned them to | Customers who called them | Customers wh
 
 
 
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>The Impact Business Network Academy’s draft material, as published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Revised on 9 December 2026 by an AI agent from the original Academy guide (drafted 4 December 2026), and renamed from "Partner with a neighboring business" so that it is not mistaken for a business partnership; revised again on 10 December 2026 by an AI agent after an AI review, and a third time on 10 December 2026 by an AI agent after an AI re-check, which opened the FTC’s page on exclusive dealing, that IBR could not open before, and its Endorsement Guides answers whole, and which changed the sentence on exclusive dealing and the example line in step 8. Every outside page named below was opened through a fetch tool on 9 or 10 December 2026; the tool returns a copy stored earlier and answers questions about it, and the time of each copy is given where the tool gave one. IBR opened no licensing board’s page and no state’s law on paid referrals, it opened only one federal rule on referral payments (one example, in one field) and no survey of others, and it opened no court decision or agency page that applies competition law to a referral arrangement between businesses that do different work. The note and every sentence about what it must not contain are IBR’s reading and were not walked through with any business. No person has reviewed this guide, and no attorney has read it, including its sentences on competition law, on paying or receiving anything for a referral, on a reciprocal arrangement as a connection to disclose, and on telling customers. The examples are made up. Revision r4, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r3 without a new revision: on 11 December 2026, a second version of the worked example with one assumption changed was added. Nothing else was changed in this revision. No person has reviewed this guide, r4 included.</dd><dt>IBR revision</dt><dd>r4, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>FC6</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>Academy draft material published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Revised on 9 December 2026 by an AI agent from the original Academy guide (drafted 4 December 2026), and renamed from "Partner with a neighboring business" so that it is not mistaken for a business partnership; revised again on 10 December 2026 by an AI agent after an AI review, and a third time on 10 December 2026 by an AI agent after an AI re-check, which opened the FTC’s page on exclusive dealing, that IBR could not open before, and its Endorsement Guides answers whole, and which changed the sentence on exclusive dealing and the example line in step 8. Every outside page named below was opened through a fetch tool on 9 or 10 December 2026; the tool returns a copy stored earlier and answers questions about it, and the time of each copy is given where the tool gave one. IBR opened no licensing board’s page and no state’s law on paid referrals, it opened only one federal rule on referral payments (one example, in one field) and no survey of others, and it opened no court decision or agency page that applies competition law to a referral arrangement between businesses that do different work. The note and every sentence about what it must not contain are IBR’s reading and were not walked through with any business. No person has reviewed this guide, and no attorney has read it, including its sentences on competition law, on paying or receiving anything for a referral, on a reciprocal arrangement as a connection to disclose, and on telling customers. The examples are made up. Revision r4, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r3 without a new revision: on 11 December 2026, a second version of the worked example with one assumption changed was added. Nothing else was changed in this revision. No person has reviewed this guide, r4 included.</dd><dt>IBR revision</dt><dd>r4, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>FC6</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -420,12 +413,8 @@ Month | Customers I mentioned them to | Customers who called them | Customers wh
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">The Impact family</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Paid services for small businesses. Compare scope and starter prices.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Free business listings and local referrals. Managed workflows are optional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lessons, tools and open questions. No purchase or membership required.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
+    <p class="rev">Source for the adapted material · Impact Business Network Academy, 5 December 2026.</p>
     <p class="contact" id="contact">Contact: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r4, prepared 12 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>

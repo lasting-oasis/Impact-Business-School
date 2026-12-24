@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -346,7 +339,7 @@ html.js .noscript-calc{display:none}
 <p>Esta tabla muestra solamente dónde está el material de aprendizaje de IBR. No existe ninguna evaluación, ninguna credencial ni forma de solicitarla, y nada de estas listas cuenta para una. Las listas son herramientas para que usted juzgue su propio avance.</p>
 <div class="table" tabindex="0" role="region" aria-label="Dónde está hoy el material de aprendizaje de cada nivel, tabla, se desplaza hacia los lados si es ancha"><table><thead><tr><th scope="col">Nivel</th><th scope="col">Dónde está hoy el material de aprendizaje</th><th scope="col">Qué hay ahora</th></tr></thead><tbody><tr><th scope="row">Completó el material</th><td><a href="../academy/index.html#paths">Las rutas de aprendizaje</a></td><td>8 rutas de aprendizaje con su propia página; 49 de 49 pasos en ellas están listos para leer.</td></tr><tr><th scope="row">Comprensión teórica</th><td>La sección "Check your understanding" al final de cada una <a href="../academy/index.html#courses">lección</a>: una lista de autoverificación, un conjunto de práctica donde una lección lo tiene, o ambos</td><td>De 48 lecciones, 47 terminan con una lista de autoverificación (159 elementos en total) y 48 tienen un conjunto de práctica (preguntas con retroalimentación y un ejercicio). Una lista es para que usted la marque; un conjunto de práctica es práctica en su propio navegador. Ninguno es una evaluación.</td></tr><tr><th scope="row">Competencia práctica</th><td>La lista "Check your work" al final de cada una <a href="../academy/index.html#browse">guía</a>, y el procedimiento de validación en el Plano <a href="../blueprints/financial-system.html#validation-procedure">Un sistema financiero para un negocio pequeño</a></td><td>48 guías tienen una lista, 350 elementos en total; 3 Planos con un procedimiento de validación de 21 verificaciones.</td></tr><tr><th scope="row">Un estándar de prestación de servicios</th><td>Fuera de IBR</td><td>Lo establece y verifica la organización que presta el servicio. IBR no tiene material de aprendizaje para esto.</td></tr></tbody></table></div>
 <h2 id="principles">Principios</h2>
-<ul><li><strong>Competencia, no membresía.</strong> La certificación reconocería lo que una persona puede hacer de manera demostrable. No se vendería como beneficio de membresía ni se otorgaría por asistir.</li><li><strong>Primero los estándares publicados.</strong> No existiría ninguna evaluación antes de que sus criterios, sus evaluadores y su proceso de apelación estén escritos y aprobados.</li><li><strong>Separada del comercio.</strong> Un certificado de IBR no autorizaría a nadie a revender, subcontratar ni representar los servicios de Impact Business Solutions o de Impact Business Network. Cualquier acuerdo de ese tipo sería decisión propia de esas organizaciones, bajo sus propios estándares.</li></ul>
+<ul><li><strong>Competencia, no membresía.</strong> La certificación reconocería lo que una persona puede hacer de manera demostrable. No se vendería como beneficio de membresía ni se otorgaría por asistir.</li><li><strong>Primero los estándares publicados.</strong> No existiría ninguna evaluación antes de que sus criterios, sus evaluadores y su proceso de apelación estén escritos y aprobados.</li><li><strong>Separada del comercio.</strong> Un certificado de IBR no autorizaría a nadie a revender, subcontratar ni representar los servicios de otra organización. Cada organización fija sus propias condiciones.</li></ul>
 <h2 id="what-ibr-certification-would-not-be">Lo que la certificación de IBR no sería</h2>
 <ul><li>No sería una calificación académica acreditada.</li><li>No sería una licencia profesional. Donde un campo requiere licencia (por ejemplo, contabilidad, derecho o algunos oficios), solo el organismo que otorga la licencia puede conceder el permiso de ejercer.</li><li>No sería una garantía de empleo, de ingresos ni de resultados para el negocio.</li></ul>
 <h2 id="what-must-exist-before-any-certification-is-offered">Lo que debe existir antes de ofrecer cualquier certificación</h2>
@@ -362,12 +355,7 @@ html.js .noscript-calc{display:none}
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r2, preparada el 6 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

@@ -1,5 +1,5 @@
-/* Hero: a small neural network reads a business's records and fires its answer into the family's dot field.
-   The network is drawn in SVG over the scene. The field is the Solutions three.js halftone field: discs that
+/* Hero: a small neural network reads a business's records and fires its answer into the dot field.
+   The network is drawn in SVG over the scene. The field is a three.js halftone field: discs that
    face the camera on a plane seen in perspective, lifted and tinted by the rings passing through them.
    Time runs in ticks of a twentieth of a second, the unit the stages in data.py are written in. */
 (function(){

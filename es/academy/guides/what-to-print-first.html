@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -409,7 +402,7 @@ LETREROS
 <p>Todas se abrieron con una herramienta de consulta el 9 de diciembre de 2026, que devuelve una copia guardada antes.</p>
 <ul><li><a href="https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business" rel="noopener" class="out">FTC: advertising FAQs, a guide for small business</a> (los anunciantes deben tener pruebas antes de que salga el anuncio; copia guardada el 9 de diciembre de 2026, 14:18 UTC)</li><li><a href="https://www.avery.com/help/article/why-is-the-color-on-my-screen-different-than-what-is-printing" rel="noopener" class="out">Avery: why is the color on my screen different from what is printing</a> (la página de ayuda de una empresa de impresión: RGB frente a CMYK; los azules brillantes suelen imprimirse mucho más oscuros; una prueba electrónica solo donde no se requiere una coincidencia exacta de color)</li><li><a href="https://a2gov.org/departments/planning/Pages/Sign%20Ordinance%20Update.aspx" rel="noopener" class="out">City of Ann Arbor, Michigan: sign regulations</a> (un ejemplo de una regla de ciudad sobre letreros en vehículos estacionados en un local; la página no muestra fecha)</li><li><a href="https://www.citrusheights.net/232/Temporary-Signs" rel="noopener" class="out">City of Citrus Heights, California: temporary signs</a> (un ejemplo de una regla de ciudad: un permiso, la propiedad del propio negocio, no en el derecho de paso público; la página no muestra fecha)</li><li><a href="https://insurance.utah.gov/consumers/auto/business-auto" rel="noopener" class="out">Utah Insurance Department: business use of your auto</a> (la página de un regulador estatal: una póliza personal de auto puede no cubrir el uso comercial; hable con su agente sobre cualquier uso comercial; copia guardada el 8 de diciembre de 2026, 18:27 UTC)</li></ul>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Si quiere que le diseñen tarjetas, volantes o letreros, es un trabajo que ofrece, entre otros, Impact Business Solutions. Para las reglas sobre letreros, pregunte a la oficina de planificación o de permisos de su ciudad o condado. Nada en esta guía depende de ello.</p>
+<p>Si quiere que le diseñen tarjetas, volantes o letreros, es un trabajo. Para las reglas sobre letreros, pregunte a la oficina de planificación o de permisos de su ciudad o condado. Nada en esta guía depende de ello.</p>
 <nav class="pager" aria-labelledby="pp-look-like-one-business"><p class="pathpos" id="pp-look-like-one-business">Paso 4 de 5 en <a href="../../academy/paths/look-like-one-business.html">Parecer un solo negocio</a></p><a rel="prev" href="../../academy/guides/service-sheet.html">← Un menú u hoja de servicios que los clientes puedan leer</a><a rel="next" href="../../academy/guides/two-social-profiles.html">Configure dos perfiles en redes sociales y diez publicaciones →</a></nav>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -422,7 +415,7 @@ LETREROS
 
 
 <section class="panel"><h2>En estas rutas</h2><ul><li><a href="../../academy/paths/look-like-one-business.html">Parecer un solo negocio</a> (paso 4 de 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 4 de diciembre de 2026). Cada página externa mencionada abajo se abrió con una herramienta de consulta el 9 de diciembre de 2026; la herramienta devuelve copias guardadas antes, y la hora se indica donde la herramienta la dio. Las reglas sobre letreros provienen de dos páginas de ciudades elegidas como ejemplos, que difieren entre sí; no se leyó ninguna regla de la ciudad de ningún lector. La frase sobre el seguro de vehículos se apoya en la página de un solo departamento estatal de seguros. El método para leer un mes de menciones es propio de IBR y no se ha probado. Ninguna persona ha revisado esta guía, ningún lector primerizo la ha probado, ningún abogado ni agente de seguros ha leído sus frases sobre letreros y seguros, y no se recorrió el proceso de pruebas de ninguna imprenta. Los ejemplos son inventados. Revisada de nuevo el 9 de diciembre de 2026 por un agente de IA tras una revisión de IA: los ejemplos de Rosa y de Kofi ahora imprimen primero una sola pieza, como dice la regla de la guía, y las dos preguntas sobre letreros se muestran como lista. Ninguna persona ha revisado este cambio. Revisión r3, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de r2 sin una nueva revisión: el 11 de diciembre de 2026 se añadió una segunda versión del ejemplo resuelto con una suposición cambiada. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida. Revisión r4, 12 de diciembre de 2026, por un agente de IA tras una revisión de IA del texto añadido el 11 de diciembre de 2026 (una revisión de IA, no de una persona): la variación con la suposición cambiada dice con claridad que lo que ella hace es lo mismo en ambas versiones. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r4 incluida.</dd><dt>Revisión de IBR</dt><dd>r4, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>BR4</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 4 de diciembre de 2026). Cada página externa mencionada abajo se abrió con una herramienta de consulta el 9 de diciembre de 2026; la herramienta devuelve copias guardadas antes, y la hora se indica donde la herramienta la dio. Las reglas sobre letreros provienen de dos páginas de ciudades elegidas como ejemplos, que difieren entre sí; no se leyó ninguna regla de la ciudad de ningún lector. La frase sobre el seguro de vehículos se apoya en la página de un solo departamento estatal de seguros. El método para leer un mes de menciones es propio de IBR y no se ha probado. Ninguna persona ha revisado esta guía, ningún lector primerizo la ha probado, ningún abogado ni agente de seguros ha leído sus frases sobre letreros y seguros, y no se recorrió el proceso de pruebas de ninguna imprenta. Los ejemplos son inventados. Revisada de nuevo el 9 de diciembre de 2026 por un agente de IA tras una revisión de IA: los ejemplos de Rosa y de Kofi ahora imprimen primero una sola pieza, como dice la regla de la guía, y las dos preguntas sobre letreros se muestran como lista. Ninguna persona ha revisado este cambio. Revisión r3, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de r2 sin una nueva revisión: el 11 de diciembre de 2026 se añadió una segunda versión del ejemplo resuelto con una suposición cambiada. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida. Revisión r4, 12 de diciembre de 2026, por un agente de IA tras una revisión de IA del texto añadido el 11 de diciembre de 2026 (una revisión de IA, no de una persona): la variación con la suposición cambiada dice con claridad que lo que ella hace es lo mismo en ambas versiones. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r4 incluida.</dd><dt>Revisión de IBR</dt><dd>r4, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>BR4</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -430,12 +423,8 @@ LETREROS
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r4, preparada el 12 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

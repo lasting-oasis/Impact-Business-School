@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -398,7 +391,7 @@ REVISIÓN MENSUAL (10 minutos)
 <h2 id="sources-and-references">Fuentes y referencias</h2>
 <ul><li><a href="https://www.atlassian.com/agile/kanban/wip-limits" rel="noopener" class="out">Atlassian: Work in progress (WIP) limits</a> (leído el 6 de diciembre de 2026: qué es un límite al trabajo en curso y las razones que se dan a su favor; la explicación de un proveedor sobre una técnica general, no un estándar)</li><li><a href="https://www.irs.gov/faqs/estimated-tax" rel="noopener" class="out">IRS: Estimated tax (impuesto estimado)</a> (leído el 6 de diciembre de 2026: las cuatro fechas de vencimiento usadas para la tarjeta trimestral)</li><li><a href="../../academy/lessons/processes-and-systems.html">Procesos y sistemas</a> y <a href="../../academy/lessons/measure-improve-automate.html">Medir, mejorar y dónde encaja la tecnología</a></li><li>No se abrió ni se probó ningún software de tableros para esta guía. La página de ayuda de un proveedor no pudo abrirse el 6 de diciembre de 2026, así que no se describe ningún producto.</li></ul>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Si varias personas comparten el trabajo y las tarjetas se siguen perdiendo, montar un tablero compartido con tareas recurrentes y una persona responsable para cada una es trabajo profesional, que ofrece, entre otros, Impact Business Solutions. Nada en esta guía depende de ello: una hoja de papel y 15 minutos el lunes son el método completo.</p>
+<p>Si varias personas comparten el trabajo y las tarjetas se siguen perdiendo, montar un tablero compartido con tareas recurrentes y una persona responsable para cada una es trabajo profesional. Nada en esta guía depende de ello: una hoja de papel y 15 minutos el lunes son el método completo.</p>
 <nav class="pager" aria-labelledby="pp-win-back-an-hour-a-day"><p class="pathpos" id="pp-win-back-an-hour-a-day">Paso 2 de 5 en <a href="../../academy/paths/win-back-an-hour-a-day.html">Recupere una hora al día</a></p><a rel="prev" href="../../academy/guides/decide-what-to-automate-first.html">← Decida qué automatizar primero</a><a rel="next" href="../../academy/guides/set-up-an-ai-assistant-for-customer-messages.html">Configure un asistente de IA para redactar sus mensajes a clientes →</a></nav>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -411,7 +404,7 @@ REVISIÓN MENSUAL (10 minutos)
 
 
 <section class="panel"><h2>En estas rutas</h2><ul><li><a href="../../academy/paths/win-back-an-hour-a-day.html">Recupere una hora al día</a> (paso 2 de 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Redactada a partir del tutorial original de la Academia, que no había sido revisado por una segunda IA ni por una persona, y reescrita el 6 de diciembre de 2026 como un proceso en el sentido de la lección sobre procesos y sistemas. Las columnas, el límite de tres y la revisión de los lunes son sugerencias propias de IBR y no se han probado. Se leyeron el 6 de diciembre de 2026 una idea externa (los límites al trabajo en curso) y una tabla externa de fechas (impuesto estimado); no se abrió ni se probó ningún producto de software. Nadie ha usado el tablero durante cuatro semanas ni ha informado de los resultados. Revisión r2, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de r1 sin una nueva revisión: el 6 de diciembre de 2026, tras una revisión independiente de IA, se reformularon o añadieron la introducción, algunas frases sobre lo que se estanca y lo que conviene automatizar, la lista de tarjetas recurrentes del ejemplo (una quinta tarjeta, copiar las consultas del sitio web) y una frase sobre el tablero de Kofi; el 11 de diciembre de 2026 se añadieron un punto titulado Cuando el método no encaja y una segunda versión del ejemplo resuelto con un supuesto cambiado. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r2 incluida. Revisión r3, 12 de diciembre de 2026, por un agente de IA tras una revisión de IA del texto añadido el 11 de diciembre de 2026 (una revisión de IA, no una revisión de una persona): la variación con un supuesto cambiado llama Ben, y no Ana, a la segunda persona, y dice de quién son los 27 minutos que pasan a la hoja. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida.</dd><dt>Revisión de IBR</dt><dd>r3, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>OP4</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Redactada a partir del tutorial original de la Academia, que no había sido revisado por una segunda IA ni por una persona, y reescrita el 6 de diciembre de 2026 como un proceso en el sentido de la lección sobre procesos y sistemas. Las columnas, el límite de tres y la revisión de los lunes son sugerencias propias de IBR y no se han probado. Se leyeron el 6 de diciembre de 2026 una idea externa (los límites al trabajo en curso) y una tabla externa de fechas (impuesto estimado); no se abrió ni se probó ningún producto de software. Nadie ha usado el tablero durante cuatro semanas ni ha informado de los resultados. Revisión r2, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de r1 sin una nueva revisión: el 6 de diciembre de 2026, tras una revisión independiente de IA, se reformularon o añadieron la introducción, algunas frases sobre lo que se estanca y lo que conviene automatizar, la lista de tarjetas recurrentes del ejemplo (una quinta tarjeta, copiar las consultas del sitio web) y una frase sobre el tablero de Kofi; el 11 de diciembre de 2026 se añadieron un punto titulado Cuando el método no encaja y una segunda versión del ejemplo resuelto con un supuesto cambiado. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r2 incluida. Revisión r3, 12 de diciembre de 2026, por un agente de IA tras una revisión de IA del texto añadido el 11 de diciembre de 2026 (una revisión de IA, no una revisión de una persona): la variación con un supuesto cambiado llama Ben, y no Ana, a la segunda persona, y dice de quién son los 27 minutos que pasan a la hoja. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r3 incluida.</dd><dt>Revisión de IBR</dt><dd>r3, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>OP4</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -419,12 +412,8 @@ REVISIÓN MENSUAL (10 minutos)
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r3, preparada el 12 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

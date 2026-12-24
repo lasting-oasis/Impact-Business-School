@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -410,7 +403,7 @@ Look again on: __________</code></pre>
 <ul><li><a href="https://knowledge.workspace.google.com/admin/domains/verify-your-domain-for-google-workspace" rel="noopener" class="out">Google Workspace: verify your domain</a> (the nine-day and 21-day deadlines and the billing condition; read again 10 December 2026; copy stored 9 December 2026, 03:30 UTC)</li><li><a href="https://knowledge.workspace.google.com/admin/domains/set-up-mx-records-for-google-workspace" rel="noopener" class="out">Google Workspace: set up MX records</a> (the record, removing other MX records and why, up to 72 hours; the company’s older help address for this page now redirects here; read again 10 December 2026; copy stored 9 December 2026, 04:23 UTC)</li><li><a href="https://knowledge.workspace.google.com/admin/security/about-authentication-methods" rel="noopener" class="out">Google Workspace: about authentication methods</a> (what SPF, DKIM and DMARC each do; copy stored 5 December 2026, 07:07 UTC)</li><li><a href="https://knowledge.workspace.google.com/admin/security/set-up-spf" rel="noopener" class="out">Google Workspace: set up SPF</a> (add or update the TXT record; each domain must have its own SPF record; the record should include all servers that send email for the domain; remove domains or addresses no longer used for sending; up to 48 hours; opened 10 December 2026, and again 10 December 2026 for the fourth change, with the same stored copy; page "Last updated 2026-12-03 UTC"; copy stored 9 December 2026, 10:40 UTC)</li><li><a href="https://knowledge.workspace.google.com/admin/security/troubleshoot-spf-issues" rel="noopener" class="out">Google Workspace: troubleshoot SPF issues</a> (only one SPF record per domain; several can send email to spam; consolidate into one; opened 10 December 2026, and again 10 December 2026 for the fourth change, with the same stored copy; page "Last updated 2026-11-10 UTC"; copy stored 1 December 2026, 09:18 UTC)</li><li><a href="https://knowledge.workspace.google.com/admin/security/set-up-dmarc" rel="noopener" class="out">Google Workspace: set up DMARC</a> (SPF or DKIM first, 48 hours, start with p=none, delivery issues without SPF or DKIM; add or update the TXT record named _dmarc; if DMARC is already set up, review its reports; the page does not say a domain may have only one DMARC record; read again 10 December 2026, and once more for the fourth change with the same stored copy; copy stored 8 December 2026, 17:49 UTC)</li><li><a href="https://www.ftc.gov/business-guidance/small-businesses/cybersecurity" rel="noopener" class="out">FTC: cybersecurity for small business</a> (email authentication and business email imposters among its topics; the imposter scam and the advice to confirm wire-transfer requests by a call; page last modified 5 December 2025; copy stored 9 December 2026, 04:25 UTC)</li><li>The lessons <a href="../../academy/lessons/processes-and-systems.html">Processes and systems</a> and <a href="../../academy/lessons/measure-improve-automate.html">Measuring, improving, and where technology fits</a></li></ul>
 <p>IBR did not open a page from any domain registrar, from Microsoft or from any other email provider, so the guide gives no steps for them. The FTC’s own page on email authentication could not be fetched on 9 December 2026, so nothing here rests on it.</p>
 <h2 id="if-you-want-help">If you want help</h2>
-<p>If you want someone to set up your domain’s email for you, that is work offered among others by Impact Business Solutions. Nothing in this guide depends on it, and the records on your page are yours to keep.</p>
+<p>If you want someone to set up your domain’s email for you, that is work you can hire someone to do. Nothing in this guide depends on it, and the records on your page are yours to keep.</p>
 <nav class="pager" aria-labelledby="pp-set-up-your-tools"><p class="pathpos" id="pp-set-up-your-tools">Step 3 of 5 in <a href="../../academy/paths/set-up-your-tools.html">Set up your tools</a></p><a rel="prev" href="../../academy/guides/secure-your-accounts.html">← Secure your accounts: a password manager and two-step sign-in</a><a rel="next" href="../../academy/guides/booking-page.html">Set up a calendar customers can book from →</a></nav>
     </article>
     <aside class="side" aria-label="About this page">
@@ -423,7 +416,7 @@ Look again on: __________</code></pre>
 
 
 <section class="panel"><h2>In these paths</h2><ul><li><a href="../../academy/paths/set-up-your-tools.html">Set up your tools</a> (step 3 of 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>The Impact Business Network Academy’s draft material, as published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Revised on 9 December 2026 by an AI agent from the original Academy guide (drafted 5 December 2026), changed again on 10 December 2026 by an AI agent after a second AI check of the first version, changed a third time on 10 December 2026 by an AI agent after an AI re-check of that change, and changed a fourth time on 10 December 2026 by an AI agent after an AI re-check of the third change. The third change said a domain has one SPF record, so a record already there is changed and not copied, and named a second SPF record as a cause of junk that waiting will not fix. The fourth says to keep a sender that still sends as the domain: the reader lists every service that sends as the domain before removing any part of an existing SPF record, and removes only a service that no longer sends; it also says to look for a DMARC record already there and update it rather than add a second. Every outside page named below was opened through a fetch tool on 9 December 2026; the Google pages whose sentences changed were opened again on 10 December 2026, and the three pages on SPF and DMARC were opened again on 10 December 2026 for the fourth change; the tool returns a copy stored earlier, and the time of each copy is given where the tool gave one. The one product example, Google Workspace, is taken from that company’s own help pages, is dated, and was not walked through on a real domain: the agent has no domain or account. No person has reviewed this guide or the change, or the third change, or the fourth change, no one has followed it on a real domain, and no security professional or email specialist has read it. The order of the steps and the handling of an existing SPF or DMARC record are IBR’s reading and an email or DNS specialist has not checked them. The examples are made up. Revision r5, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r4 without a new revision: on 11 December 2026, a second version of the worked example with one assumption changed was added. Nothing else was changed in this revision. No person has reviewed this guide, r5 included. Revision r6, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the changed-assumption variation says Rosa replaces the SPF record, which is how the invoicing tool is lost. Nothing else was changed in this revision. No person has reviewed this guide, r6 included.</dd><dt>IBR revision</dt><dd>r6, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>SW3</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>Academy draft material published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Revised on 9 December 2026 by an AI agent from the original Academy guide (drafted 5 December 2026), changed again on 10 December 2026 by an AI agent after a second AI check of the first version, changed a third time on 10 December 2026 by an AI agent after an AI re-check of that change, and changed a fourth time on 10 December 2026 by an AI agent after an AI re-check of the third change. The third change said a domain has one SPF record, so a record already there is changed and not copied, and named a second SPF record as a cause of junk that waiting will not fix. The fourth says to keep a sender that still sends as the domain: the reader lists every service that sends as the domain before removing any part of an existing SPF record, and removes only a service that no longer sends; it also says to look for a DMARC record already there and update it rather than add a second. Every outside page named below was opened through a fetch tool on 9 December 2026; the Google pages whose sentences changed were opened again on 10 December 2026, and the three pages on SPF and DMARC were opened again on 10 December 2026 for the fourth change; the tool returns a copy stored earlier, and the time of each copy is given where the tool gave one. The one product example, Google Workspace, is taken from that company’s own help pages, is dated, and was not walked through on a real domain: the agent has no domain or account. No person has reviewed this guide or the change, or the third change, or the fourth change, no one has followed it on a real domain, and no security professional or email specialist has read it. The order of the steps and the handling of an existing SPF or DMARC record are IBR’s reading and an email or DNS specialist has not checked them. The examples are made up. Revision r5, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r4 without a new revision: on 11 December 2026, a second version of the worked example with one assumption changed was added. Nothing else was changed in this revision. No person has reviewed this guide, r5 included. Revision r6, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the changed-assumption variation says Rosa replaces the SPF record, which is how the invoicing tool is lost. Nothing else was changed in this revision. No person has reviewed this guide, r6 included.</dd><dt>IBR revision</dt><dd>r6, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>SW3</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -431,12 +424,8 @@ Look again on: __________</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">The Impact family</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Paid services for small businesses. Compare scope and starter prices.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Free business listings and local referrals. Managed workflows are optional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lessons, tools and open questions. No purchase or membership required.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
+    <p class="rev">Source for the adapted material · Impact Business Network Academy, 5 December 2026.</p>
     <p class="contact" id="contact">Contact: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r6, prepared 12 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>

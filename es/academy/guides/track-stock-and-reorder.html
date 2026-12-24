@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -403,7 +396,7 @@ Mi expectativa para el próximo trimestre, escrita antes de que empiece: _______
 <ul><li><a href="https://quickbooks.intuit.com/r/midsize-business/reorder-point-formula/" rel="noopener" class="out">QuickBooks (Intuit): reorder point formula</a> (la fórmula, una definición de inventario de seguridad y el consejo de revisar el uso y el plazo de entrega al menos cada trimestre; el blog de una empresa de software; copia guardada el 8 de diciembre de 2026, 13:42 UTC; no se pudieron distinguir las fechas de publicación y de actualización de la página)</li><li><a href="https://en.wikipedia.org/wiki/Reorder_point" rel="noopener" class="out">Wikipedia: reorder point</a> (la misma regla con otras palabras; la página no distingue entre revisar las existencias todo el tiempo y revisarlas a intervalos fijos; copia guardada el 4 de septiembre de 2026)</li><li><a href="https://www.osha.gov/hazcom" rel="noopener" class="out">OSHA: hazard communication</a> (los empleadores con sustancias químicas peligrosas en el trabajo deben poner a disposición de los trabajadores expuestos las etiquetas y las hojas de datos de seguridad y capacitarlos; sin fecha en la página; copia guardada el 9 de diciembre de 2026, 20:10 UTC)</li><li><a href="https://scm.ncsu.edu/?p=486" rel="noopener" class="out">Periodic review system, an inventory management models tutorial from a supply chain program</a> (reabastecer hasta un nivel R de demanda promedio durante el periodo de reorden más el plazo de entrega de reabastecimiento, más inventario de seguridad, y sumar Q = R – I; la fórmula en sí es una imagen en la página, así que IBR leyó las palabras que la rodean; la página no menciona las existencias pedidas; con fecha del 28 de enero de 2011; leída el 10 de diciembre de 2026; copia guardada el 9 de diciembre de 2026, 12:00 UTC)</li><li>Las lecciones <a href="../../academy/lessons/money-in-a-business.html">Ingresos, costos, ganancia y efectivo</a>, <a href="../../academy/lessons/processes-and-systems.html">Procesos y sistemas</a> y <a href="../../academy/lessons/measure-improve-automate.html">Medir, mejorar y dónde encaja la tecnología</a></li></ul>
 <p>IBR abrió el 9 de diciembre de 2026 una página de tutorial del mismo programa sobre la fórmula del punto de reorden; la herramienta no pudo leer la fórmula en ella (es una imagen), así que nada de lo que hay aquí se apoya en ella. La forma de la regla para un solo día fijo de pedido, el conteo de las existencias pedidas y el redondeo a un paquete van más allá de lo que dice la página de revisión periódica, y el inventario de seguridad inicial y la verificación trimestral no tienen una fuente que IBR haya leído; todo esto no se ha probado. IBR no abrió la página de ninguna autoridad tributaria sobre existencias mantenidas para reventa, ni las reglas del impuesto sobre las ventas de ningún estado, ni las reglas de ningún departamento de salud sobre almacenar alimentos.</p>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Si mantiene existencias para reventa, o las existencias valen mucho, pregunte a un contador cómo se tratan en sus libros. Un sistema de seguimiento con alertas configuradas para usted es un trabajo que ofrece, entre otros, Impact Business Solutions. Nada de esta guía depende de eso, y la hoja de la plantilla basta para que un negocio pequeño empiece.</p>
+<p>Si mantiene existencias para reventa, o las existencias valen mucho, pregunte a un contador cómo se tratan en sus libros. Un sistema de seguimiento con alertas configuradas para usted es un trabajo. Nada de esta guía depende de eso, y la hoja de la plantilla basta para que un negocio pequeño empiece.</p>
 
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -416,7 +409,7 @@ Mi expectativa para el próximo trimestre, escrita antes de que empiece: _______
 
 
 
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 4 de diciembre de 2026), revisada de nuevo el 10 de diciembre de 2026 por un agente de IA después de una revisión de IA, y una tercera vez el 10 de diciembre de 2026 por un agente de IA después de una nueva verificación de IA, que abrió el tutorial de un programa de cadena de suministro sobre el sistema de revisión periódica y cambió una nota de la plantilla. La fórmula básica del punto de reorden se lee en dos páginas publicadas, el blog de una empresa de software y un artículo de enciclopedia, abiertas mediante una herramienta de consulta el 9 de diciembre de 2026; el tutorial se abrió de la misma manera el 10 de diciembre de 2026. La herramienta devuelve una copia guardada antes. El tutorial da la misma idea de pedir hasta un nivel, con el tiempo entre revisiones sumado al plazo de entrega; la forma de la regla para un solo día fijo de pedido, el conteo de las existencias ya pedidas, el redondeo a un paquete, el tamaño inicial de un inventario de seguridad y la verificación trimestral son propios de IBR y no se han probado. La aritmética se verificó a mano y las cuatro fórmulas de la plantilla se recalcularon en LibreOffice, no en ningún otro programa de hojas de cálculo. Con esta guía no se contó ni se pidió ninguna existencia. Ninguna persona la ha revisado: ningún lector primerizo, ningún contador ni nadie que administre un almacén la ha leído. Los ejemplos son inventados. Más tarde, el 10 de diciembre de 2026, la etiqueta de una frase, sobre la regla de pedir hasta un nivel, cambió de regla de IBR a consejo de IBR, de modo que solo las dos reglas de la casa de la persona dueña se llamen reglas; ninguna otra línea cambió, y ninguna persona ha revisado el cambio. Revisión r4, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de la r3 sin una nueva revisión: el 11 de diciembre de 2026 se agregó una segunda versión del ejemplo resuelto con un supuesto cambiado. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r4 incluida.</dd><dt>Revisión de IBR</dt><dd>r4, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>OP5</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 4 de diciembre de 2026), revisada de nuevo el 10 de diciembre de 2026 por un agente de IA después de una revisión de IA, y una tercera vez el 10 de diciembre de 2026 por un agente de IA después de una nueva verificación de IA, que abrió el tutorial de un programa de cadena de suministro sobre el sistema de revisión periódica y cambió una nota de la plantilla. La fórmula básica del punto de reorden se lee en dos páginas publicadas, el blog de una empresa de software y un artículo de enciclopedia, abiertas mediante una herramienta de consulta el 9 de diciembre de 2026; el tutorial se abrió de la misma manera el 10 de diciembre de 2026. La herramienta devuelve una copia guardada antes. El tutorial da la misma idea de pedir hasta un nivel, con el tiempo entre revisiones sumado al plazo de entrega; la forma de la regla para un solo día fijo de pedido, el conteo de las existencias ya pedidas, el redondeo a un paquete, el tamaño inicial de un inventario de seguridad y la verificación trimestral son propios de IBR y no se han probado. La aritmética se verificó a mano y las cuatro fórmulas de la plantilla se recalcularon en LibreOffice, no en ningún otro programa de hojas de cálculo. Con esta guía no se contó ni se pidió ninguna existencia. Ninguna persona la ha revisado: ningún lector primerizo, ningún contador ni nadie que administre un almacén la ha leído. Los ejemplos son inventados. Más tarde, el 10 de diciembre de 2026, la etiqueta de una frase, sobre la regla de pedir hasta un nivel, cambió de regla de IBR a consejo de IBR, de modo que solo las dos reglas de la casa de la persona dueña se llamen reglas; ninguna otra línea cambió, y ninguna persona ha revisado el cambio. Revisión r4, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había cambiado después de la r3 sin una nueva revisión: el 11 de diciembre de 2026 se agregó una segunda versión del ejemplo resuelto con un supuesto cambiado. No se cambió nada más en esta revisión. Ninguna persona ha revisado esta guía, r4 incluida.</dd><dt>Revisión de IBR</dt><dd>r4, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>OP5</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -424,12 +417,8 @@ Mi expectativa para el próximo trimestre, escrita antes de que empiece: _______
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r4, preparada el 12 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

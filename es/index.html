@@ -16,9 +16,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -73,7 +70,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -114,17 +111,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -185,18 +178,7 @@ html:not(.js) .answer{right:var(--gutter);bottom:1.25rem}
 
 .model-note{max-width:52rem;padding-bottom:2rem;color:var(--muted-2);font-size:.9rem}
 
-/* What IBR is for: the three sisters side by side, each with its ownership test. */
-.roles{display:grid;gap:1rem;margin-top:2rem}
-@media(min-width:56rem){.roles{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.role{display:grid;gap:.5rem;align-content:start;padding:1.1rem 1.2rem;border:3px solid var(--ink);border-radius:.5rem}
-.role.ibr{background:var(--ink);color:var(--sheet)}
-.role.ibr h3{color:var(--pop)}
-.role.ibs{background:var(--pop)}
-.role.ibn{background:var(--pen);color:var(--sheet);border-color:var(--pen)}
-.role h3{font-size:1.5rem;line-height:1}
-.role .job{font-weight:700}
-.role .test{font-size:.92rem}
-.role .eg{font-size:.92rem;font-style:italic}
+
 
 .divs{display:grid;gap:1rem;margin-top:2rem}
 @media(min-width:40rem){.divs{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -321,32 +303,6 @@ html:not(.js) .answer{right:var(--gutter);bottom:1.25rem}
   <p class="wrap model-note" id="model-note">Un modelo de enseñanza, no un hallazgo. Muestra cómo lo que hay en el registro limita lo que se puede concluir. No muestra que todo negocio deba automatizar, que más datos garanticen una decisión correcta, que el crecimiento siga, ni que algún negocio real haya pasado por estas etapas.</p>
 </section>
 
-<section class="band sheet" id="purpose">
-  <div class="wrap">
-    <h2 class="d">Aprenda, solicite un servicio o encuentre a otro negocio.</h2>
-    <p class="band-lede">Impact Business School ofrece materiales gratuitos de Impact Business Research. Puede estudiar sin comprar servicios ni inscribirse en la red.</p>
-    <div class="roles">
-      <article class="role ibr">
-        <h3 class="d">Impact Business Research</h3>
-        <p class="job">Educación e investigación.</p>
-        <p class="test"><b>La prueba:</b> ¿Enseña o proporciona conocimiento?</p>
-        <p class="eg">Enseña a construir un sistema de reservas.</p>
-      </article>
-      <article class="role ibs">
-        <h3 class="d">Impact Business Solutions</h3>
-        <p class="job">Servicios profesionales y creación de sistemas.</p>
-        <p class="test"><b>La prueba:</b> ¿Crea o entrega una solución para un cliente?</p>
-        <p class="eg">Construye un sistema de reservas para un cliente.</p>
-      </article>
-      <article class="role ibn">
-        <h3 class="d">Impact Business Network</h3>
-        <p class="job">Directorio gratuito de negocios y referidos locales.</p>
-        <p class="test"><b>La prueba:</b> ¿Conecta a negocios que pueden trabajar juntos?</p>
-        <p class="eg">Permite encontrar a un especialista para la parte del trabajo que usted no realiza.</p>
-      </article>
-    </div>
-  </div>
-</section>
 
 <section class="band mist" id="learn">
   <div class="wrap">
@@ -396,12 +352,7 @@ html:not(.js) .answer{right:var(--gutter);bottom:1.25rem}
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r1, preparada el 6 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

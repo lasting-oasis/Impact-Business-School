@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -410,7 +403,7 @@ Volver a contar el: __________</code></pre>
 <ul><li><a href="https://support.google.com/calendar/answer/11608416?hl=en" rel="noopener" class="out">Google Calendar: learn about appointment schedules</a> (qué es un horario; una suscripción de pago habilita una página de reservas profesional, recordatorios por correo y reservas de pago; la página no tiene fecha; copia almacenada el 8 de diciembre de 2026, 05:07 UTC)</li><li><a href="https://support.google.com/calendar/answer/10729749?hl=en" rel="noopener" class="out">Google Calendar: create an appointment schedule</a> (los pasos, la disponibilidad, los márgenes, el límite diario, el tiempo de anticipación predeterminado de 4 horas, los campos del formulario, las confirmaciones y hasta 5 recordatorios; dice que el texto del recordatorio no se puede editar y no dice si una confirmación o un recordatorio se puede desactivar; leída de nuevo el 10 de diciembre de 2026; la página no tiene fecha; copia almacenada el 8 de diciembre de 2026, 15:10 UTC)</li><li><a href="https://support.google.com/calendar/answer/10733297?hl=en" rel="noopener" class="out">Google Calendar: share your appointment schedule</a> (la página siempre es pública; lo que puede ver cualquiera con el enlace; la página no tiene fecha; copia almacenada el 8 de diciembre de 2026, 12:02 UTC)</li><li>La guía <a href="../../academy/guides/appointment-reminders.html">Recordatorios de citas</a> (por qué aquí no se activa ningún recordatorio) y las lecciones <a href="../../academy/lessons/measure-improve-automate.html">Medir, mejorar y dónde encaja la tecnología</a> y <a href="../../academy/lessons/what-ai-tools-are.html">Qué son las herramientas de IA, y qué no son</a></li></ul>
 <p>IBR no abrió la página de ayuda de ningún otro calendario, ni leyó cómo maneja el ejemplo más de un calendario, qué envía de forma predeterminada cuando alguien reserva, ni si algo de ello se puede desactivar. Lo primero se prueba en el paso 7, y lo segundo y lo tercero se anotan allí y se deciden allí. Una persona que haga una visita de prueba en una cuenta real le debe a esta guía esa respuesta.</p>
 <h2 id="if-you-want-help">Si quiere ayuda</h2>
-<p>Si quiere que alguien configure reservas para varios empleados o el pago al reservar, es un trabajo que ofrece, entre otros, Impact Business Solutions. Nada en esta guía depende de ello, y la configuración de su página es suya y se queda con usted.</p>
+<p>Si quiere que alguien configure reservas para varios empleados o el pago al reservar, es un trabajo. Nada en esta guía depende de ello, y la configuración de su página es suya y se queda con usted.</p>
 <nav class="pager" aria-labelledby="pp-set-up-your-tools"><p class="pathpos" id="pp-set-up-your-tools">Paso 4 de 5 en <a href="../../academy/paths/set-up-your-tools.html">Configure sus herramientas</a></p><a rel="prev" href="../../academy/guides/business-email-on-your-domain.html">← Configure el correo del negocio en su propio dominio</a><a rel="next" href="../../academy/guides/back-up-your-files.html">Haga copias de seguridad de los archivos de su negocio y pruebe la copia →</a></nav>
     </article>
     <aside class="side" aria-label="Acerca de esta página">
@@ -423,7 +416,7 @@ Volver a contar el: __________</code></pre>
 
 
 <section class="panel"><h2>En estas rutas</h2><ul><li><a href="../../academy/paths/set-up-your-tools.html">Configure sus herramientas</a> (paso 4 de 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>El material en borrador de la Academia de Impact Business Network, tal como se publicó el 5 December 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 5 de diciembre de 2026), modificada de nuevo el 10 de diciembre de 2026 por un agente de IA tras una segunda revisión con IA de la primera versión, modificada una tercera vez el 10 de diciembre de 2026 por un agente de IA tras una nueva revisión con IA de ese cambio, y modificada una cuarta vez el 10 de diciembre de 2026 por un agente de IA tras una nueva revisión con IA del tercer cambio. El tercer cambio decía, como un hecho sobre la herramienta que usted elija, qué hacer cuando la confirmación de la reserva no se puede desactivar, y ya no enviaba a la persona lectora a otra guía para ese caso. El cuarto hace que el paso 8 y la lista de verificación sean tan estrictos como el paso 7 (un recordatorio o un seguimiento que no se puede desactivar significa otra herramienta o ningún enlace; solo se puede aceptar una confirmación), dice en la introducción que una confirmación que no se puede desactivar es la única excepción a dejar el envío en sus manos, y escribe la confirmación de Rosa con la dirección de la visita. Cada página externa que se nombra abajo se abrió mediante una herramienta de consulta el 9 de diciembre de 2026, y la página sobre cómo crear un horario se abrió de nuevo el 10 de diciembre de 2026; la herramienta devuelve una copia almacenada con anterioridad, y la hora de cada copia se indica cuando la herramienta la dio (las tres páginas del calendario se almacenaron el 8 de diciembre de 2026). El único ejemplo de producto, Google Calendar, se toma de las propias páginas de ayuda de esa empresa, lleva fecha y no se recorrió en una cuenta real: el agente no tiene ninguna. Ninguna persona ha revisado esta guía ni el cambio, ni el tercer cambio, ni el cuarto cambio, nadie la ha seguido en un calendario real y ningún abogado ha leído sus oraciones sobre los mensajes a clientes ni sobre los datos que recoge un formulario de reservas. Los ejemplos son inventados. Revisión r5, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había modificado después de la r4 sin una nueva revisión: el 10 de diciembre de 2026 se reformuló una línea de la lista de verificación, sobre los mensajes que el calendario envía por sí solo; el 11 de diciembre de 2026 se añadió una segunda versión del ejemplo resuelto con un supuesto cambiado. En esta revisión no se cambió nada más. Ninguna persona ha revisado esta guía, ni siquiera la r5. Revisión r6, 12 de diciembre de 2026, por un agente de IA tras una revisión con IA del texto añadido el 11 de diciembre de 2026 (una revisión con IA, no una revisión de una persona): la variación con el supuesto cambiado dice qué le da a Rosa el aviso con más anticipación. En esta revisión no se cambió nada más. Ninguna persona ha revisado esta guía, ni siquiera la r6.</dd><dt>Revisión de IBR</dt><dd>r6, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>SW4</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">De dónde proviene esto</h2><dl><dt>Adaptado de</dt><dd>Material en borrador de la Academia publicado el 5 de diciembre de 2026</dd><dt>Qué se ha verificado y qué no</dt><dd>Revisada el 9 de diciembre de 2026 por un agente de IA a partir de la guía original de la Academia (redactada el 5 de diciembre de 2026), modificada de nuevo el 10 de diciembre de 2026 por un agente de IA tras una segunda revisión con IA de la primera versión, modificada una tercera vez el 10 de diciembre de 2026 por un agente de IA tras una nueva revisión con IA de ese cambio, y modificada una cuarta vez el 10 de diciembre de 2026 por un agente de IA tras una nueva revisión con IA del tercer cambio. El tercer cambio decía, como un hecho sobre la herramienta que usted elija, qué hacer cuando la confirmación de la reserva no se puede desactivar, y ya no enviaba a la persona lectora a otra guía para ese caso. El cuarto hace que el paso 8 y la lista de verificación sean tan estrictos como el paso 7 (un recordatorio o un seguimiento que no se puede desactivar significa otra herramienta o ningún enlace; solo se puede aceptar una confirmación), dice en la introducción que una confirmación que no se puede desactivar es la única excepción a dejar el envío en sus manos, y escribe la confirmación de Rosa con la dirección de la visita. Cada página externa que se nombra abajo se abrió mediante una herramienta de consulta el 9 de diciembre de 2026, y la página sobre cómo crear un horario se abrió de nuevo el 10 de diciembre de 2026; la herramienta devuelve una copia almacenada con anterioridad, y la hora de cada copia se indica cuando la herramienta la dio (las tres páginas del calendario se almacenaron el 8 de diciembre de 2026). El único ejemplo de producto, Google Calendar, se toma de las propias páginas de ayuda de esa empresa, lleva fecha y no se recorrió en una cuenta real: el agente no tiene ninguna. Ninguna persona ha revisado esta guía ni el cambio, ni el tercer cambio, ni el cuarto cambio, nadie la ha seguido en un calendario real y ningún abogado ha leído sus oraciones sobre los mensajes a clientes ni sobre los datos que recoge un formulario de reservas. Los ejemplos son inventados. Revisión r5, 12 de diciembre de 2026, por un agente de IA para que la revisión coincida con el texto, que se había modificado después de la r4 sin una nueva revisión: el 10 de diciembre de 2026 se reformuló una línea de la lista de verificación, sobre los mensajes que el calendario envía por sí solo; el 11 de diciembre de 2026 se añadió una segunda versión del ejemplo resuelto con un supuesto cambiado. En esta revisión no se cambió nada más. Ninguna persona ha revisado esta guía, ni siquiera la r5. Revisión r6, 12 de diciembre de 2026, por un agente de IA tras una revisión con IA del texto añadido el 11 de diciembre de 2026 (una revisión con IA, no una revisión de una persona): la variación con el supuesto cambiado dice qué le da a Rosa el aviso con más anticipación. En esta revisión no se cambió nada más. Ninguna persona ha revisado esta guía, ni siquiera la r6.</dd><dt>Revisión de IBR</dt><dd>r6, 12 de diciembre de 2026</dd><dt>Estado de IBR</dt><dd>Revisión de IBR. Sin revisión humana ni profesional</dd><dt>Referencia original</dt><dd>SW4</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -431,12 +424,8 @@ Volver a contar el: __________</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">La familia Impact</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Servicios de pago para pequeños negocios. Compare el alcance y los precios iniciales.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Directorio gratuito y referidos locales. La gestión de tareas es opcional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lecciones, herramientas y preguntas abiertas. No se requiere comprar ni ser miembro.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/es/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/es/">Impact Business Network</a></div>
+    <p class="rev">Fuente del material adaptado · Academia de Impact Business Network, 5 de diciembre de 2026.</p>
     <p class="contact" id="contact">Contacto: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revisión r6, preparada el 12 de diciembre de 2026. Edición preliminar · en revisión. Edición preliminar: en revisión, correcciones en curso.</p>
   </div>

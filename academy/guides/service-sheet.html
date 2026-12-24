@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -405,7 +398,7 @@ What else changed that month:</code></pre>
 <p>All opened through a fetch tool on 9 December 2026, which returns a copy stored earlier.</p>
 <ul><li><a href="https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business" rel="noopener" class="out">FTC: advertising FAQs, a guide for small business</a> (advertising must be truthful and backed by proof before the ad runs; terms that affect cost near the price)</li><li><a href="https://www.oag.ca.gov/hiddenfees" rel="noopener" class="out">California Attorney General: SB 478, hidden fees</a> (one state’s rule on advertised prices; other states differ; the page does not say how it applies to a service sheet, so read it before relying on it)</li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" rel="noopener" class="out">W3C: Understanding contrast (minimum), WCAG 2.2</a> (4.5 to 1 for ordinary text; 3 to 1 for large text)</li><li><a href="https://www.avalara.com/learn/whitepapers/service-taxability-by-state" rel="noopener" class="out">Avalara: state-by-state guide to charging sales tax on services</a> (a tax-software company’s overview, not a state’s page: no two states tax the same services; ask the state’s department of revenue; the page’s own metadata gives a modified date of November 4, 2026)</li></ul>
 <h2 id="if-you-want-help">If you want help</h2>
-<p>If you want the sheet designed or put on a page, that is work offered among others by Impact Business Solutions. If you are unsure whether a claim or a pricing condition is allowed in your trade or state, ask your state’s tax agency, your licensing board or an attorney. Nothing in this guide depends on it.</p>
+<p>If you want the sheet designed or put on a page, that is work you can hire someone to do. If you are unsure whether a claim or a pricing condition is allowed in your trade or state, ask your state’s tax agency, your licensing board or an attorney. Nothing in this guide depends on it.</p>
 <nav class="pager" aria-labelledby="pp-look-like-one-business"><p class="pathpos" id="pp-look-like-one-business">Step 3 of 5 in <a href="../../academy/paths/look-like-one-business.html">Look like one business</a></p><a rel="prev" href="../../academy/guides/usable-phone-photos.html">← Take usable photos with a phone</a><a rel="next" href="../../academy/guides/what-to-print-first.html">Cards, flyers and signs: what to print first →</a></nav>
     </article>
     <aside class="side" aria-label="About this page">
@@ -418,7 +411,7 @@ What else changed that month:</code></pre>
 
 
 <section class="panel"><h2>In these paths</h2><ul><li><a href="../../academy/paths/look-like-one-business.html">Look like one business</a> (step 3 of 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>The Impact Business Network Academy’s draft material, as published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Revised on 9 December 2026 by an AI agent from the original Academy guide (drafted 4 December 2026). Every outside page named below was opened through a fetch tool on 9 December 2026; the tool returns a copy stored earlier, and the time of each copy is given where the tool gave one. The sales-tax sentence rests on one tax-software company’s overview of the states, which is not a state’s own page, and on advice to ask your state. No state’s food rules were read. No person has reviewed this guide, no one outside the business has tested it by choosing a service from a finished sheet, and no accountant or state tax office has read its sentence on sales tax. The examples are made up. Revised again on 9 December 2026 by an AI agent after an AI review: the sentence on guarantees is now marked as IBR’s advice, not the FTC’s rule, and its two questions under "Decide first" now show as intended. No person has reviewed this change. Revision r3, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r2 without a new revision: on 9 December 2026, one sentence on which promises to write on the sheet was reworded so that it advises against a promise you will not honor; on 11 December 2026, a second version of the worked example with one assumption changed was added. Nothing else was changed in this revision. No person has reviewed this guide, r3 included. Revision r4, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the changed-assumption variation says the quote is the promise for that job, as the guide’s ideas do, and sends the old-sheet question to an attorney. Nothing else was changed in this revision. No person has reviewed this guide, r4 included. Owed to a person: an attorney’s reading of the old-sheet sentence.</dd><dt>IBR revision</dt><dd>r4, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>BR3</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>Academy draft material published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Revised on 9 December 2026 by an AI agent from the original Academy guide (drafted 4 December 2026). Every outside page named below was opened through a fetch tool on 9 December 2026; the tool returns a copy stored earlier, and the time of each copy is given where the tool gave one. The sales-tax sentence rests on one tax-software company’s overview of the states, which is not a state’s own page, and on advice to ask your state. No state’s food rules were read. No person has reviewed this guide, no one outside the business has tested it by choosing a service from a finished sheet, and no accountant or state tax office has read its sentence on sales tax. The examples are made up. Revised again on 9 December 2026 by an AI agent after an AI review: the sentence on guarantees is now marked as IBR’s advice, not the FTC’s rule, and its two questions under "Decide first" now show as intended. No person has reviewed this change. Revision r3, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r2 without a new revision: on 9 December 2026, one sentence on which promises to write on the sheet was reworded so that it advises against a promise you will not honor; on 11 December 2026, a second version of the worked example with one assumption changed was added. Nothing else was changed in this revision. No person has reviewed this guide, r3 included. Revision r4, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the changed-assumption variation says the quote is the promise for that job, as the guide’s ideas do, and sends the old-sheet question to an attorney. Nothing else was changed in this revision. No person has reviewed this guide, r4 included. Owed to a person: an attorney’s reading of the old-sheet sentence.</dd><dt>IBR revision</dt><dd>r4, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>BR3</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -426,12 +419,8 @@ What else changed that month:</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">The Impact family</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Paid services for small businesses. Compare scope and starter prices.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Free business listings and local referrals. Managed workflows are optional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lessons, tools and open questions. No purchase or membership required.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
+    <p class="rev">Source for the adapted material · Impact Business Network Academy, 5 December 2026.</p>
     <p class="contact" id="contact">Contact: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r4, prepared 12 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>

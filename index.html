@@ -7,30 +7,30 @@
 <meta name="description" content="Free business school. Work through pricing, quotes and payments. Explore the Academy, open research, blueprints, practical tools, Build Log and certification proposal.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/portal.css">
+<link rel="stylesheet" href="assets/portal.css?v=school-1">
 <link rel="stylesheet" href="assets/cases.css">
-<link rel="stylesheet" href="assets/curriculum.css">
-<script defer src="assets/catalog.js"></script>
+<link rel="stylesheet" href="assets/curriculum.css?v=school-1">
+<script defer src="assets/catalog.js?v=school-1"></script>
 <script defer src="assets/curriculum-data.js"></script>
 <script defer src="assets/curriculum.js"></script>
-<script defer src="assets/portal.js"></script>
+<script defer src="assets/portal.js?v=school-1"></script>
 <script defer src="assets/cases.js"></script>
 <noscript><style>
-#impact-guide :is(.isites,.isearchbox,.isuggest,.slip input,.buttons,.ibridge,.ifield){display:none}
+#impact-guide :is(.isearchbox,.isuggest,.slip input,.buttons,.ibridge,.ifield){display:none}
 </style></noscript>
 </head>
 <body>
 <a class="skip" href="#divisions">Skip to divisions</a>
-<main id="impact-guide" data-site="0" data-solutions="https://lasting-oasis.github.io/impact-business-solutions/" data-network="https://lasting-oasis.github.io/ImpactBusinessNetwork/">
+<main id="impact-guide">
 <div class="ibar">
  <div class="iw itop">
-  <div class="ibrand"><span data-logo></span><div><b>Impact</b><small data-brand>Business School</small></div></div>
-  <div class="isites" role="group" aria-label="Switch between Impact sites">
-   <button type="button" class="cursor-interaction" aria-pressed="true"><i class="dot"></i>School</button>
-   <button type="button" class="cursor-interaction" aria-pressed="false"><i class="dot"></i>Solutions</button>
-   <button type="button" class="cursor-interaction" aria-pressed="false"><i class="dot"></i>Network</button>
-  </div>
-  <a class="ilang" target="_blank" rel="noopener" lang="es" data-es href="es/index.html">Español<svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 16L16 4M5 4H16V15"/></svg></a>
+  <div class="ibrand"><svg viewBox="0 0 42 38" aria-hidden="true" fill="currentColor"><circle cx="16" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="16" cy="18" r="5"/><path d="M25 27L34 36" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg><div><b>Impact</b><small>Business School</small></div></div>
+  <nav class="school-nav" aria-label="School">
+   <a href="academy/index.html">Academy</a>
+   <a href="#practice">Practice</a>
+   <a href="research/index.html">Research</a>
+  </nav>
+  <a class="ilang" href="es/index.html" lang="es" hreflang="es">Español</a>
  </div>
 </div>
 <div class="ihero">
@@ -41,39 +41,28 @@
    <p>Learn for free as you price a job with Rosa and manage the morning rush at Kofi’s bakery.</p>
    <a class="cm-jump cursor-interaction" href="#curriculum">Curriculum map ↓</a>
    <div class="iart">
-    <a data-scene="0" class="cursor-interaction" href="#model">
+    <a data-scene class="cursor-interaction" href="#model">
      <img width="1536" height="1024" fetchpriority="high" src="assets/kofi-bakery.webp" alt="Kofi’s bakery unfolds from an open book.">
      <span>Follow a bakery order <b aria-hidden="true">→</b></span>
     </a>
-    <button type="button" data-scene="1" class="cursor-interaction" hidden>
-     <img width="1536" height="1024" loading="lazy" src="assets/studio.webp" alt="A designer builds Kofi’s new website in a pop-up toolbox.">
-     <span>Browse services <b aria-hidden="true">→</b></span>
-    </button>
-    <button type="button" data-scene="2" class="cursor-interaction" hidden>
-     <img width="1536" height="1024" loading="lazy" src="assets/neighbors.webp" alt="Kofi meets the café owner across the street on a folded map.">
-     <span>Explore the directory <b aria-hidden="true">→</b></span>
-    </button>
    </div>
-   <div role="search" class="isearchbox" aria-label="Search across all three Impact sites">
+   <div role="search" class="isearchbox" aria-label="Search the school">
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-    <input type="search" aria-label="Search all of Impact" placeholder="Search all of Impact" maxlength="80" autocomplete="off">
+    <input type="search" aria-label="Search lessons, guides and tools" placeholder="Search the school" maxlength="80" autocomplete="off">
     <button type="button" class="cursor-interaction">Search</button>
    </div>
    <div class="isuggest">
     <button type="button" class="cursor-interaction"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#price"/></svg>Pricing</button>
     <button type="button" class="cursor-interaction"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>Missed calls</button>
     <button type="button" class="cursor-interaction"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#partners"/></svg>Referrals</button>
-    <button type="button" class="cursor-interaction icompare" data-problem><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#fork"/></svg>Compare</button>
    </div>
   </div>
  </div>
 </div>
 <div class="iresults iw" hidden>
  <div class="isubhead"><h2 aria-live="polite"></h2><button type="button" class="iclose cursor-interaction">Clear search ×</button></div>
- <div class="ifilters" role="group" aria-label="Filter search results"></div>
  <div class="imatches"></div>
  <div class="ipages"></div>
- <p class="ilegal">Check each service page for current availability and pricing. Listings marked in development are previews.</p>
 </div>
 <section id="curriculum" class="cm" aria-labelledby="cm-title">
  <div class="iw">
@@ -238,7 +227,7 @@
       <div><dt><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>Dana calls</dt><dd>Give her the specialist’s public number.</dd></div>
       <div><dt><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#partners"/></svg>Rosa introduces</dt><dd>Get Dana’s permission to share her details.</dd></div>
      </dl>
-     <p>“Carpet shampooing is outside my quote. Would you prefer the cleaner’s number, or may I share your name and phone number with them so they can call you?”</p><p class="case-links"><a href="library/index.html#referral-note">Use a referral note →</a><a href="https://lasting-oasis.github.io/ImpactBusinessNetwork/directory.html">Find a partner →</a><a href="https://lasting-oasis.github.io/impact-business-solutions/#s30">Compare paid outreach →</a></p></div>
+     <p>“Carpet shampooing is outside my quote. Would you prefer the cleaner’s number, or may I share your name and phone number with them so they can call you?”</p><p class="case-links"><a href="library/index.html#referral-note">Use a referral note →</a></p></div>
    </div>
    <p class="evidence">Does listing exclusions reduce disputes? This remains an open question. <a href="research/index.html#q2">See the proposed test →</a></p>
   </details>
@@ -250,7 +239,7 @@
      <div class="call-count">
       <span><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>3 calls</span><span><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#caller"/></svg>1 caller</span><span><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#speech"/></svg>1 inquiry</span>
      </div>
-     <h3>Try a reply for a new inquiry</h3><p>“Thanks for calling Rosa’s Cleaning. What kind of cleaning do you need, and which day works for you?”</p><p>Check permission before texting. If Rosa is booked, ask before making a referral.</p><p class="case-links"><a href="library/index.html#missed-call-replies">Get replies and a tally →</a><a href="https://lasting-oasis.github.io/impact-business-solutions/#s36">See text-back setup →</a><a href="https://lasting-oasis.github.io/ImpactBusinessNetwork/#network">How referrals work →</a></p></div>
+     <h3>Try a reply for a new inquiry</h3><p>“Thanks for calling Rosa’s Cleaning. What kind of cleaning do you need, and which day works for you?”</p><p>Check permission before texting. If Rosa is booked, ask before making a referral.</p><p class="case-links"><a href="library/index.html#missed-call-replies">Get replies and a tally →</a></p></div>
    </div>
   </details>
   <details id="bakery">
@@ -286,14 +275,14 @@
 
 <div class="ibridge" id="paths">
  <div class="iw">
-  <div class="isubhead"><h2>One problem. Three paths.</h2><button class="iret cursor-interaction" hidden>Back to sections ↑</button></div>
+  <div class="isubhead"><h2>Practice with a business problem</h2></div>
   <div role="group" aria-label="Choose a business problem" class="ipicks">
    <button class="cursor-interaction" aria-pressed="true"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#quote"/></svg>Quotes take too long</button>
    <button class="cursor-interaction" aria-pressed="false"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#call"/></svg>I miss calls</button>
    <button class="cursor-interaction" aria-pressed="false"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#map"/></svg>I need local customers</button>
    <button class="cursor-interaction" aria-pressed="false"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#partners"/></svg>I want more referrals</button>
   </div>
-  <div class="iroutes" aria-live="polite"></div>
+  <div class="exercise" aria-live="polite"></div>
   <div class="iquick"><b>Want to test this in your business?</b><button class="cursor-interaction" aria-expanded="false" aria-controls="im-example">Try the four stages ↓</button></div>
   <div id="im-example" class="istudy" hidden>
    <div class="isteps" role="group" aria-label="Choose a stage">
@@ -383,14 +372,8 @@
  </div>
 </section>
 <footer class="ibase"><div class="iw">
- <h2>Explore the Impact family</h2>
- <div class="family-links">
-  <a href="https://lasting-oasis.github.io/Impact-Business-Research/"><b>Research →</b>Lessons, tools and open questions</a>
-  <a href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Solutions →</b>Paid services for small businesses</a>
-  <a href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Network →</b>Free listings and local referrals</a>
- </div>
- <p>Impact Business School uses materials from Impact Business Research. You can study for free without buying a service or joining the Network.</p>
- <div class="ifoot"><a href="#divisions">All divisions ↑</a><a href="privacy/index.html">Privacy</a><a href="mailto:impactbusinessresearch07@gmail.com">Contact Research</a></div>
+ <div class="ifoot"><a href="#divisions">All divisions ↑</a><a href="privacy/index.html">Privacy</a><a href="mailto:impactbusinessresearch07@gmail.com">Contact the school</a></div>
+ <div class="other-links"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a><a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
 </div></footer>
 </main>
 </body>

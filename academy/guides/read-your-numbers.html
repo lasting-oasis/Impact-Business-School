@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -446,7 +439,7 @@ Notes on one-off items this month:</code></pre>
 <ul><li><a href="https://www.sba.gov/business-guide/manage-your-business/manage-your-finances" rel="noopener" class="out">SBA: Manage your finances</a> (United States, federal; read 7 December 2026, page modified 27 October 2026: look closely at money in and money out; the accrual method records a sale when it is completed, the cash method when payment is received)</li><li><a href="https://www.irs.gov/publications/p538" rel="noopener" class="out">IRS: Publication 538, Accounting periods and methods</a> (United States, federal; read 7 December 2026, revision of January 2022: the cash method generally reports income when received and deducts expenses when paid, the accrual method when earned and incurred; if an inventory is necessary to account for income, purchases and sales must use an accrual method, though a small business taxpayer may choose not to keep an inventory; used here as teaching ideas, not to say which method your return must use)</li><li><a href="https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm" rel="noopener" class="out">NIST/SEMATECH e-Handbook of Statistical Methods: What are control charts?</a> (read 7 December 2026: a control chart has a center line and upper and lower control limits; a point outside the limits is a reason to search for an assignable cause; used here only for the idea of ordinary variation against a cause that can be found, not for any chart method)</li><li><a href="https://www.bls.gov/cps/seasfaq.htm" rel="noopener" class="out">U.S. Bureau of Labor Statistics: What is seasonal adjustment?</a> (read 7 December 2026, page last modified 16 October 2001: labor figures move with seasonal events, including changes in weather, harvests, major holidays and school schedules, which follow a more or less regular pattern each year. The page does not discuss comparing a month with the same month a year earlier; that is IBR’s suggestion for a business without seasonally adjusted figures)</li></ul>
 <p>The five numbers, the usual-range rule with its chances, and the three-line check are IBR’s own and have not been tested on a real business; the chances are IBR’s arithmetic for independent months, not a measurement. This guide uses no third-party figures.</p>
 <h2 id="if-you-want-help">If you want help</h2>
-<p>An accountant or bookkeeper for your actual accounts, for tax and for what you can set aside. Filling the page in automatically from your records is a service offered among others by Impact Business Solutions. The page is complete without it, and nothing in this guide depends on it.</p>
+<p>An accountant or bookkeeper for your actual accounts, for tax and for what you can set aside. Filling the page in automatically from your records is a service you can hire someone to do. The page is complete without it, and nothing in this guide depends on it.</p>
 <nav class="pager" aria-labelledby="pp-grow-past-yourself"><p class="pathpos" id="pp-grow-past-yourself">Step 5 of 6 in <a href="../../academy/paths/grow-past-yourself.html">Grow past yourself</a></p><a rel="prev" href="../../academy/guides/email-past-customers.html">← Email past customers once a month</a><a rel="next" href="../../academy/guides/hire-your-first-helper.html">Hire your first helper →</a></nav>
     </article>
     <aside class="side" aria-label="About this page">
@@ -459,7 +452,7 @@ Notes on one-off items this month:</code></pre>
 
 
 <section class="panel"><h2>In these paths</h2><ul><li><a href="../../academy/paths/grow-past-yourself.html">Grow past yourself</a> (step 5 of 6)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>The Impact Business Network Academy’s draft material, as published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Drafted. Rewritten for IBR on 7 December 2026 by an AI agent from an earlier ten-line cash page: the numbers, the profit and bank bridge, the reading of a change, the usual-range rule and the three-line check are new. Revised the same day (r2) by an AI agent after an independent AI review, which is not a human or professional review: the bridge uses the change over the month in what is owed, ingredients on the shelf and card sales not yet paid out, in both directions, with a line for sales tax; the usual-range rule says what a month outside the range does not show, with its chance of a false signal worked out for independent months and checked by a simulation; Rosa’s April and May use the move-out price set in the lesson on objectives, strategies and decisions, and every figure that depends on it was recomputed. The arithmetic of both worked examples comes from the shared made-up scenario registry and was recomputed by script on 7 December 2026. The four outside pages were opened again through a fetch tool on 7 December 2026, some as stored copies (see Sources). The usual-range rule and the three-line check are IBR’s own and untested. No accountant, bookkeeper, statistician or small-business owner has reviewed the page or filled it in. Not accounting or tax advice. Revision r3, 9 December 2026: an AI agent, after a further independent AI re-check (not a human review), stated the April jobs as booked after the rise, as the lesson on objectives, strategies and decisions says the new price applies to bookings made after 1 April. Revision r4, 9 December 2026: an AI agent corrected this status so that it says who made the r3 change; the guide’s text and figures did not change, and no person reviewed this revision.</dd><dt>IBR revision</dt><dd>r4, 9 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>GR5</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>Academy draft material published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Drafted. Rewritten for IBR on 7 December 2026 by an AI agent from an earlier ten-line cash page: the numbers, the profit and bank bridge, the reading of a change, the usual-range rule and the three-line check are new. Revised the same day (r2) by an AI agent after an independent AI review, which is not a human or professional review: the bridge uses the change over the month in what is owed, ingredients on the shelf and card sales not yet paid out, in both directions, with a line for sales tax; the usual-range rule says what a month outside the range does not show, with its chance of a false signal worked out for independent months and checked by a simulation; Rosa’s April and May use the move-out price set in the lesson on objectives, strategies and decisions, and every figure that depends on it was recomputed. The arithmetic of both worked examples comes from the shared made-up scenario registry and was recomputed by script on 7 December 2026. The four outside pages were opened again through a fetch tool on 7 December 2026, some as stored copies (see Sources). The usual-range rule and the three-line check are IBR’s own and untested. No accountant, bookkeeper, statistician or small-business owner has reviewed the page or filled it in. Not accounting or tax advice. Revision r3, 9 December 2026: an AI agent, after a further independent AI re-check (not a human review), stated the April jobs as booked after the rise, as the lesson on objectives, strategies and decisions says the new price applies to bookings made after 1 April. Revision r4, 9 December 2026: an AI agent corrected this status so that it says who made the r3 change; the guide’s text and figures did not change, and no person reviewed this revision.</dd><dt>IBR revision</dt><dd>r4, 9 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>GR5</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -467,12 +460,8 @@ Notes on one-off items this month:</code></pre>
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">The Impact family</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Paid services for small businesses. Compare scope and starter prices.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Free business listings and local referrals. Managed workflows are optional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lessons, tools and open questions. No purchase or membership required.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
+    <p class="rev">Source for the adapted material · Impact Business Network Academy, 5 December 2026.</p>
     <p class="contact" id="contact">Contact: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r4, prepared 9 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>

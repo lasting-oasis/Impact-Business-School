@@ -14,9 +14,6 @@
 <style>
 @font-face{font-family:"Headline Stand-in";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Roboto Bold"),local("Roboto-Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");font-weight:800;size-adjust:86%}
 :root{
-  /* The third sister. Solutions is yellow paper, the Network is blue paper, Research is black.
-     Yellow is the signal and the answer, blue is the record that goes in, white is the reading page.
-     The family's halftone dot field lies under the hero; here the network fires into it. */
   --ground:#000000;
   --sheet:#FFFFFF;
   --pop:#FFDB1F;
@@ -71,7 +68,7 @@ input[type=file]{max-width:100%}
 .skip{position:absolute;left:-999rem;top:.5rem;z-index:40;padding:.5rem .9rem;border-radius:.5rem;background:var(--pop);color:var(--ink);font-weight:700}
 .skip:focus{left:var(--gutter)}
 
-/* Buttons: the family's 3px border and .5rem corners. Yellow and a white outline on black; black on white. */
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.55rem 1.1rem;border:3px solid var(--ink);border-radius:.5rem;background:var(--ink);color:var(--pop);font-size:1rem;font-weight:700;line-height:1.1;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--pen);border-color:var(--pen);color:var(--sheet)}
 .btn.y{background:var(--pop);border-color:var(--pop);color:var(--ink)}
@@ -112,17 +109,13 @@ input[type=file]{max-width:100%}
 .band-lede{max-width:42rem;margin-top:.75rem;color:var(--ink-soft)}
 .cards{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:2rem}
 
-/* Footer: the three sisters, each in its own color. */
+/* Footer */
 .foot{border-top:2px solid var(--ink-soft)}
 .foot .wrap{display:grid;gap:1.5rem;padding-block:3rem 2.5rem}
 .foot h2{font-size:1.5rem;line-height:1}
-.family{display:flex;flex-wrap:wrap;gap:1rem}
-.family a{flex:1 1 14rem;min-width:0;display:grid;gap:.25rem;padding:1rem 1.1rem;border:2px solid transparent;border-radius:.5rem;text-decoration:none}
-.family b{font-size:1.1rem}
-.family .ibs{background:var(--pop);color:var(--ink)}
-.family .ibn{background:var(--pen);color:var(--sheet)}
-.family .ibr{background:var(--ground);color:var(--sheet);border-color:var(--sheet)}
-.family a:hover{outline:3px solid var(--sheet);outline-offset:2px}
+.other-sites{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;font-size:.93rem}
+.other-sites a{color:var(--sheet);text-underline-offset:.2rem}
+.other-sites a:hover{color:var(--pop)}
 .contact{color:var(--muted-2);font-size:.9rem;overflow-wrap:anywhere}
 .contact a{color:var(--pop)}
 .nav a[aria-current="page"]{background:var(--pop);color:var(--ink)}
@@ -387,7 +380,7 @@ Date | Calls missed | Texted | Not seen in time | Called back same day</code></p
 <h2 id="sources-and-references">Sources and references</h2>
 <ul><li><a href="https://support.apple.com/guide/iphone/answer-or-decline-incoming-calls-iph3c9947bf/ios" rel="noopener" class="out">Apple: Answer or decline incoming calls on iPhone</a> (respond with a text; set your own replies)</li><li><a href="https://support.google.com/phoneapp/answer/2895524" rel="noopener" class="out">Google Phone app help: Change call settings</a> (Quick responses)</li><li><a href="https://www.govinfo.gov/content/pkg/FR-2024-03-05/pdf/2024-04587.pdf" rel="noopener" class="out">Federal Register: FCC rule on revoking consent, March 2024</a> (United States, federal: the opt-out words)</li><li><a href="https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21821.htm" rel="noopener" class="out">Federal Register: FCC final rule (FCC 26-67), 26 October 2026</a> (United States, federal: the most recent changes, including exclusive revocation methods, effective 25 November 2026; the rule’s text on govinfo was opened on 6 December 2026; the federalregister.gov page of the same rule could not be opened)</li></ul>
 <h2 id="if-you-want-help">If you want help</h2>
-<p>If your tally shows more than a few unseen calls a week, an automatic version may be worth considering, and that is the point to get advice on the consent rules. Setting one up is professional work, offered among others by Impact Business Solutions; automating it is a separate question, covered in <a href="../../academy/guides/decide-what-to-automate-first.html">Decide what to automate first</a>. Nothing in this guide depends on it; the manual method is complete without it.</p>
+<p>If your tally shows more than a few unseen calls a week, an automatic version may be worth considering, and that is the point to get advice on the consent rules. Setting one up is professional work; automating it is a separate question, covered in <a href="../../academy/guides/decide-what-to-automate-first.html">Decide what to automate first</a>. Nothing in this guide depends on it; the manual method is complete without it.</p>
 <nav class="pager" aria-labelledby="pp-win-back-an-hour-a-day"><p class="pathpos" id="pp-win-back-an-hour-a-day">Step 4 of 5 in <a href="../../academy/paths/win-back-an-hour-a-day.html">Win back an hour a day</a></p><a rel="prev" href="../../academy/guides/set-up-an-ai-assistant-for-customer-messages.html">← Set up an AI assistant to draft your customer messages</a><a rel="next" href="../../academy/guides/appointment-reminders.html">Appointment reminders →</a></nav>
     </article>
     <aside class="side" aria-label="About this page">
@@ -400,7 +393,7 @@ Date | Calls missed | Texted | Not seen in time | Called back same day</code></p
 <section class="panel" aria-labelledby="bp-h"><h2 id="bp-h">Part of a Blueprint</h2><p><small>A Blueprint joins several guides into one working system.</small></p><ul><li><a href="../../blueprints/appointments-and-communication.html">A small-business appointment and communication system</a> <small>BP02</small></li></ul></section>
 <section class="panel" aria-labelledby="rq-h"><h2 id="rq-h">Open research questions</h2><p><small>Candidate question: no results yet.</small></p><ul><li><a href="../../research/index.html#q4"><span class="ref">Q4</span> When a small business automates a routine, how should the time saved be measured so that supervision time is not left out?</a></li></ul></section>
 <section class="panel"><h2>In these paths</h2><ul><li><a href="../../academy/paths/win-back-an-hour-a-day.html">Win back an hour a day</a> (step 4 of 5)</li></ul></section>
-<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>The Impact Business Network Academy’s draft material, as published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Drafted. Independent AI review on 4 December 2026 (Android steps and a safety warning). A later correction made in the source on 4 December 2026, made every saved reply free of anything that changes per call; it is included here and covered by an automated check. Revised on 10 December 2026 (r3) by an AI agent, after an AI review of the appointments and communication Blueprint (an AI review is not a review by a person): the steps now start a stop list and look a number up on it before a saved reply is tapped, a stop of calls alone has its own word, and the guide says the text goes the moment it is tapped; the look-up is IBR’s advice. Revised again on 10 December 2026 (r4) by an AI agent, after an AI re-check of r3 (an AI re-check is not a review by a person): step 8 no longer says to hold a stop only until the person contacts you, because a stop is lifted only as the contact list guide says (the person’s own words, written down, and a decision by you); the idea and step 6 now say that how a stop of one channel reads against another is IBR’s reading and a question for an attorney, and that "don’t contact me" is written all. The legal paragraph and the sources are as they were. No person has reviewed this guide, r4 included. It has not been walked through on an iPhone or an Android phone, and the texting rules have not been read by an attorney. Noted on 11 December 2026 by an AI agent: the stop list’s column now names email too, and one sentence says that all means every channel, email included, though the method sends only texts and calls. No person has reviewed this note. Revision r5, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r4 without a new revision: on 11 December 2026, a point headed When the method does not fit and a second version of the worked example with one assumption changed were added; on 11 December 2026, the stop list’s column names email too, and one sentence says that all means every channel, email included (already noted in this status). Nothing else was changed in this revision. No person has reviewed this guide, r5 included. Revision r6, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the changed-assumption variation says the four calls not seen in time count as unanswered, as in the original. Nothing else was changed in this revision. No person has reviewed this guide, r6 included.</dd><dt>IBR revision</dt><dd>r6, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>AI3</dd></dl></section>
+<section class="panel prov" aria-labelledby="prov-h"><h2 id="prov-h">Where this came from</h2><dl><dt>Adapted from</dt><dd>Academy draft material published on 5 December 2026</dd><dt>What has and has not been checked</dt><dd>Drafted. Independent AI review on 4 December 2026 (Android steps and a safety warning). A later correction made in the source on 4 December 2026, made every saved reply free of anything that changes per call; it is included here and covered by an automated check. Revised on 10 December 2026 (r3) by an AI agent, after an AI review of the appointments and communication Blueprint (an AI review is not a review by a person): the steps now start a stop list and look a number up on it before a saved reply is tapped, a stop of calls alone has its own word, and the guide says the text goes the moment it is tapped; the look-up is IBR’s advice. Revised again on 10 December 2026 (r4) by an AI agent, after an AI re-check of r3 (an AI re-check is not a review by a person): step 8 no longer says to hold a stop only until the person contacts you, because a stop is lifted only as the contact list guide says (the person’s own words, written down, and a decision by you); the idea and step 6 now say that how a stop of one channel reads against another is IBR’s reading and a question for an attorney, and that "don’t contact me" is written all. The legal paragraph and the sources are as they were. No person has reviewed this guide, r4 included. It has not been walked through on an iPhone or an Android phone, and the texting rules have not been read by an attorney. Noted on 11 December 2026 by an AI agent: the stop list’s column now names email too, and one sentence says that all means every channel, email included, though the method sends only texts and calls. No person has reviewed this note. Revision r5, 12 December 2026, by an AI agent so that the revision matches the text, which had been changed after r4 without a new revision: on 11 December 2026, a point headed When the method does not fit and a second version of the worked example with one assumption changed were added; on 11 December 2026, the stop list’s column names email too, and one sentence says that all means every channel, email included (already noted in this status). Nothing else was changed in this revision. No person has reviewed this guide, r5 included. Revision r6, 12 December 2026, by an AI agent after an AI review of the text added on 11 December 2026 (an AI review, not a review by a person): the changed-assumption variation says the four calls not seen in time count as unanswered, as in the original. Nothing else was changed in this revision. No person has reviewed this guide, r6 included.</dd><dt>IBR revision</dt><dd>r6, 12 December 2026</dd><dt>IBR status</dt><dd>IBR revision. No human or professional review</dd><dt>Original reference</dt><dd>AI3</dd></dl></section>
     </aside>
   </div>
 </div>
@@ -408,12 +401,8 @@ Date | Calls missed | Texted | Not seen in time | Called back same day</code></p
 
 <footer class="foot">
   <div class="wrap">
-    <h2 class="d">The Impact family</h2>
-    <div class="family">
-      <a class="ibs" href="https://lasting-oasis.github.io/impact-business-solutions/"><b>Impact Business Solutions</b><span>Paid services for small businesses. Compare scope and starter prices.</span></a>
-      <a class="ibn" href="https://lasting-oasis.github.io/ImpactBusinessNetwork/"><b>Impact Business Network</b><span>Free business listings and local referrals. Managed workflows are optional.</span></a>
-      <a class="ibr" href="../../index.html"><b>Impact Business School</b><span>Lessons, tools and open questions. No purchase or membership required.</span></a>
-    </div>
+    <div class="other-sites"><a href="https://lasting-oasis.github.io/New-IBS/">Impact Business Solutions</a> · <a href="https://lasting-oasis.github.io/New-IBN/">Impact Business Network</a></div>
+    <p class="rev">Source for the adapted material · Impact Business Network Academy, 5 December 2026.</p>
     <p class="contact" id="contact">Contact: <a href="mailto:impactbusinessresearch07@gmail.com">impactbusinessresearch07@gmail.com</a></p>
     <p class="rev">Revision r6, prepared 12 December 2026. Early edition · under review. Early edition: under review, corrections in progress.</p>
   </div>
